@@ -188,7 +188,7 @@ export default function ThankYouPage() {
                   The playbook is the system. If you&apos;d rather have our team
                   run it on your Amazon channel - or you want to walk through
                   what we&apos;d do for your specific situation - grab a
-                  45-minute strategy call.
+                  25-minute discovery call.
                 </p>
                 <p className="text-obg-gray text-sm leading-relaxed mb-8 max-w-2xl mx-auto">
                   No pitch deck, no pressure. Just an honest look at your seller
@@ -204,7 +204,7 @@ export default function ThankYouPage() {
                     Get Your OBG360 Audit
                   </Link>
                   <span className="text-obg-gray text-xs">
-                    45 min · Google Meet · You pick the time
+                    25 min · Google Meet · You pick the time
                   </span>
                 </div>
               </div>

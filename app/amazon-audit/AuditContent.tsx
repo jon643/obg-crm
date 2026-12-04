@@ -315,7 +315,7 @@ export default function AuditContent({ variant }: { variant: 'site' | 'landing' 
                 <SectionLabel>Free OBG360 Audit</SectionLabel>
                 <h2 className="text-white text-3xl mb-4">Get Your Audit Started</h2>
                 <p className="text-obg-gray leading-relaxed mb-6">
-                  Tell us a little about your brand, then pick a time for a 45-minute intro call with Jon
+                  Tell us a little about your brand, then pick a time for a 25-minute intro call with Jon
                   or Dan.
                 </p>
                 <ul className="space-y-3 text-sm text-obg-gray">

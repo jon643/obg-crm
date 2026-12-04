@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Header from '@/components/layout/Header'
@@ -26,7 +27,6 @@ import {
   type ServiceIcon,
 } from '@/lib/services-data'
 
-const BOOKING_URL = 'https://app.usemotion.com/meet/dan-balda/obg-intro-45'
 
 const iconMap: Record<ServiceIcon, typeof BarChart2> = {
   ppc: BarChart2,
@@ -192,7 +192,7 @@ export default function ServicesPage() {
               <SectionLabel>Get Started</SectionLabel>
               <h2 className="text-white mb-6">Not Sure Which Service Is Right for You?</h2>
               <p className="text-obg-gray text-lg mb-10">
-                Book a free 45-minute strategy call with our team. We&apos;ll audit your Amazon presence,
+                Book a free 25-minute discovery call with our team. We&apos;ll audit your Amazon presence,
                 identify your biggest growth opportunities, and recommend the right approach - no pitch,
                 no pressure.
               </p>

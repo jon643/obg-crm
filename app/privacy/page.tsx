@@ -147,7 +147,7 @@ export default function PrivacyPage() {
             <section>
               <h2 className="text-white text-2xl font-bold mb-4">6. Third-Party Services</h2>
               <p>
-                Our website integrates third-party services such as calendar scheduling tools (Motion), analytics
+                Our website integrates third-party services such as calendar scheduling tools (iClosed), analytics
                 platforms, and email providers. These services have their own privacy policies governing how they
                 collect and use data. We encourage you to review the privacy policies of any third-party services you
                 interact with through our website.
