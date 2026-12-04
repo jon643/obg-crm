@@ -7,6 +7,7 @@ import SectionLabel from '@/components/ui/SectionLabel'
 import { ArrowRight, BookOpen } from 'lucide-react'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
 import { getAllPostsMeta } from '@/lib/blog'
+import { BOOKING_URL } from '@/lib/booking'
 
 export const metadata: Metadata = {
   title: 'Amazon Blog & Resources',
@@ -161,7 +162,7 @@ export default async function BlogPage() {
                 presence, identify your biggest opportunities, and build a plan together.
               </p>
               <Link
-                href="https://app.usemotion.com/meet/dan-balda/obg-intro-45"
+                href={BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary text-lg px-9 py-4"

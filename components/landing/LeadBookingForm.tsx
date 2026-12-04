@@ -3,8 +3,8 @@
 import { useState, FormEvent } from 'react'
 import { AlertCircle, ArrowRight, CheckCircle2, Loader2 } from 'lucide-react'
 import { trackEvent } from '@/lib/analytics'
-
-const BOOKING_URL = 'https://app.usemotion.com/meet/dan-balda/obg-intro-45'
+import { BOOKING_URL } from '@/lib/booking'
+import IClosedInline from '@/components/booking/IClosedInline'
 
 declare global {
   interface Window {
@@ -91,15 +91,7 @@ export default function LeadBookingForm({ source, submitLabel, bookingHeading, b
             <p className="text-obg-gray text-sm leading-relaxed">{bookingBlurb}</p>
           </div>
         </div>
-        <iframe
-          src={BOOKING_URL}
-          title="Pick a time for your call"
-          width="100%"
-          height="640"
-          frameBorder="0"
-          className="w-full rounded-xl min-h-[560px] bg-white"
-          style={{ border: 'none' }}
-        />
+        <IClosedInline title="Pick a time for your call" height={640} className="rounded-xl overflow-hidden bg-white" />
         <p className="text-obg-gray text-sm mt-4">
           Calendar not loading?{' '}
           <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="text-obg-orange hover:underline">

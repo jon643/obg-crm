@@ -4,12 +4,13 @@ import { useRef, useEffect, useState } from 'react'
 import AnimatedSection from '@/components/ui/AnimatedSection'
 import SectionLabel from '@/components/ui/SectionLabel'
 import { Clock, Video, Calendar } from 'lucide-react'
+import IClosedInline from '@/components/booking/IClosedInline'
 
 export default function BookCall() {
   const iframeContainerRef = useRef<HTMLDivElement>(null)
   const [iframeVisible, setIframeVisible] = useState(false)
 
-  // Only load the Motion iframe once the section scrolls into view
+  // Only load the iClosed booking widget once the section scrolls into view
   useEffect(() => {
     const el = iframeContainerRef.current
     if (!el) return
@@ -41,7 +42,7 @@ export default function BookCall() {
 
                   <div className="space-y-4">
                     {[
-                      { icon: Clock, text: '45 minutes' },
+                      { icon: Clock, text: '25 minutes' },
                       { icon: Video, text: 'Google Meet video call' },
                       { icon: Calendar, text: 'Pick a time that works for you' },
                     ].map(({ icon: Icon, text }) => (
@@ -68,18 +69,13 @@ export default function BookCall() {
                 </AnimatedSection>
               </div>
 
-              {/* Right panel - Motion calendar embed (lazy: loads when scrolled into view) */}
+              {/* Right panel - iClosed booking embed (lazy: loads when scrolled into view) */}
               <div className="p-6 lg:p-8 flex flex-col" ref={iframeContainerRef}>
                 <AnimatedSection direction="right" className="flex-1">
                   {iframeVisible ? (
-                    <iframe
-                      src="https://app.usemotion.com/meet/dan-balda/obg-intro-45"
-                      title="Book your OBG360 Account Audit call"
-                      width="100%"
-                      height="600"
-                      frameBorder="0"
-                      className="w-full rounded-xl min-h-[480px] lg:min-h-[600px]"
-                      style={{ border: 'none' }}
+                    <IClosedInline
+                      title="Book your Free Audit Discovery Call"
+                      className="rounded-xl overflow-hidden"
                     />
                   ) : (
                     <div className="w-full rounded-xl min-h-[480px] lg:min-h-[600px] bg-obg-blue-light/10 animate-pulse" />

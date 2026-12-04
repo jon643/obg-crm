@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Header from '@/components/layout/Header'
@@ -105,7 +106,7 @@ export default function BrandProtectionPage() {
                 Unauthorized resellers.
               </p>
               <Link
-                href="https://app.usemotion.com/meet/dan-balda/obg-intro-45"
+                href={BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary text-lg px-9 py-4"
@@ -254,7 +255,7 @@ export default function BrandProtectionPage() {
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link
-                  href="https://app.usemotion.com/meet/dan-balda/obg-intro-45"
+                  href={BOOKING_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary text-lg px-9 py-4"

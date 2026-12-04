@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -30,7 +31,6 @@ import {
 } from '@/lib/services-data'
 
 const BASE_URL = 'https://www.onlinebrandgrowth.com'
-const BOOKING_URL = 'https://app.usemotion.com/meet/dan-balda/obg-intro-45'
 
 const DOCS_LINKS: Record<string, string> = {
   'full-account-management': 'https://docs.onlinebrandgrowth.com/services/full-account-management',
@@ -345,7 +345,7 @@ export default function ServiceDetailPage({
               <SectionLabel>Get Started</SectionLabel>
               <h2 className="text-white mb-6">Ready to Talk Through Your Amazon Channel?</h2>
               <p className="text-obg-gray text-lg mb-10">
-                Book a free 45-minute strategy call. We&apos;ll audit your Amazon presence, pinpoint your
+                Book a free 25-minute discovery call. We&apos;ll audit your Amazon presence, pinpoint your
                 biggest growth opportunities, and recommend the right approach - no pitch, no pressure.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
