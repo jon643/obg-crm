@@ -85,7 +85,7 @@ const post: BlogPost = {
 
     <p>If you are spending on DSP without a proven SP foundation, you are paying premium prices for traffic your listing is not ready to convert. We will tell you honestly where you actually are in the lifecycle — and whether DSP should be in your plan right now or six months from now.</p>
 
-    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better outcomes in the first 30 days, you do not owe us for that time. <a href="/contact">Book your free strategy call</a> and let us audit what you are actually getting from your current advertising spend.</p>
+    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better outcomes in the first 30 days, you do not owe us for that time. <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Book your free strategy call</a> and let us audit what you are actually getting from your current advertising spend.</p>
   `,
 }
 

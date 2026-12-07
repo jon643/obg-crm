@@ -91,7 +91,7 @@ const post: BlogPost = {
     <p>The tools matter less than the process. You could do this manually if you had unlimited time. You don't. So we systematize it.</p>
 
     <h2>Work With OBG</h2>
-    <p>If you want to see how this would work for your brand, <a href="/#book-call">book a free strategy session</a>. We'll audit your account, identify the fastest wins, and map out exactly how we'll execute. And if we don't increase your profitability in the first 30 days, you don't pay. Zero risk.</p>
+    <p>If you want to see how this would work for your brand, <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy session</a>. We'll audit your account, identify the fastest wins, and map out exactly how we'll execute. And if we don't increase your profitability in the first 30 days, you don't pay. Zero risk.</p>
   `,
 }
 

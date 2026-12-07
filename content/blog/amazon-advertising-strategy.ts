@@ -87,7 +87,7 @@ const post: BlogPost = {
 
     <p>Most Amazon advertising strategies are not strategies — they are default campaign settings with monthly reporting layered on top. We build phase-aware advertising systems that treat each product as a living business asset with a lifecycle, not a set of campaigns to manage indefinitely on autopilot.</p>
 
-    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better performance in the first 30 days, you do not owe us for that time. <a href="/contact">Schedule your free strategy call</a> and let us map out what phase your products are actually in — and what the right strategy is from here.</p>
+    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better performance in the first 30 days, you do not owe us for that time. <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Schedule your free strategy call</a> and let us map out what phase your products are actually in — and what the right strategy is from here.</p>
   `,
 }
 

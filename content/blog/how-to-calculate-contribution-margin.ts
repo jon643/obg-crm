@@ -115,7 +115,7 @@ const post: BlogPost = {
 
 <p>Our <strong>Growth Team OS™</strong> runs every Amazon department your brand needs: catalog, creative, PPC, and operations. We back every engagement with a 30-day profitability guarantee: if we do not increase your profitability in the first 30 days, you get a full refund. No questions asked.</p>
 
-<p>If you want to know your actual contribution margin — not your revenue, not your gross margin, but the number that tells you what your Amazon business is actually worth — <a href="/contact">book a free strategy call</a>. We will run the analysis with you.</p>
+<p>If you want to know your actual contribution margin — not your revenue, not your gross margin, but the number that tells you what your Amazon business is actually worth — <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a>. We will run the analysis with you.</p>
   `,
 }
 

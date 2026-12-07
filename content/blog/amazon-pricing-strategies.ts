@@ -111,7 +111,7 @@ const post: BlogPost = {
 
 <p>Since 2018, we have grown four different brands to 7 figures and beyond on Amazon. We back every engagement with a 30-day profitability guarantee: if we do not increase your profitability in the first 30 days, you get a full refund. No questions asked.</p>
 
-<p>If you want a full review of your current pricing architecture and how it is interacting with your advertising and margin, <a href="/contact">book a free strategy call</a>. We will show you where the leverage is.</p>
+<p>If you want a full review of your current pricing architecture and how it is interacting with your advertising and margin, <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a>. We will show you where the leverage is.</p>
   `,
 }
 

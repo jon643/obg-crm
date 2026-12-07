@@ -91,7 +91,7 @@ const post: BlogPost = {
 
     <p>Keyword research is not a task you complete once. It is the ongoing intelligence layer that keeps your PPC strategy aligned with how real customers are actually shopping in your category right now. We do this work continuously — SQP review, competitor gap analysis, DataDive keyword audits — as part of every managed account.</p>
 
-    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better keyword coverage and stronger organic rank in the first 30 days, you do not owe us for that time. <a href="/contact">Schedule your free strategy call</a> and let us show you what is in your own SQP data that you are currently leaving on the table.</p>
+    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better keyword coverage and stronger organic rank in the first 30 days, you do not owe us for that time. <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Schedule your free strategy call</a> and let us show you what is in your own SQP data that you are currently leaving on the table.</p>
   `,
 }
 

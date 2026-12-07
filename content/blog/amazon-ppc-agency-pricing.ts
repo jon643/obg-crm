@@ -82,7 +82,7 @@ const post: BlogPost = {
 
     <p>The right question is not what the agency costs. It is what a better-managed account will produce 90 days from now — and what the gap between current performance and optimized performance is worth to your business. That gap is almost always larger than any reasonable agency fee.</p>
 
-    <p>OBG offers a free strategy call and a 30-day profitability guarantee. Let us show you exactly what we would do with your account, what it would cost, and what we expect the outcome to be. <a href="/contact">Schedule your free strategy call</a> and get a straight answer on whether we are the right fit.</p>
+    <p>OBG offers a free strategy call and a 30-day profitability guarantee. Let us show you exactly what we would do with your account, what it would cost, and what we expect the outcome to be. <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Schedule your free strategy call</a> and get a straight answer on whether we are the right fit.</p>
   `,
 }
 

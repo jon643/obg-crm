@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Header from '@/components/layout/Header'
@@ -158,7 +159,7 @@ export default function SalesRankCheckerPage() {
             <p className="text-obg-gray text-lg mb-10">
               Our founders will audit your account, benchmark your rank against competitors, and show you exactly where the growth is hiding.
             </p>
-            <Link href="/#book-call" className="btn-primary text-lg px-9 py-4 inline-block">
+            <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary text-lg px-9 py-4 inline-block">
               Get Your OBG360 Audit
             </Link>
           </div>

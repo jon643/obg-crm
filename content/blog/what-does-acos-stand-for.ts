@@ -115,7 +115,7 @@ const post: BlogPost = {
 
     <p>If your current Amazon PPC strategy is built around ACoS targets with no connection to your actual unit economics or TACoS trajectory, you are flying without instruments. We have grown brands from six figures to eight figures using a framework built on real margin math, TACoS as the north star, and phase-appropriate aggression — not arbitrary efficiency targets.</p>
 
-    <p>OBG offers a free strategy call and backs every engagement with a 30-day profitability guarantee. If we cannot show you a clear path to better outcomes in the first 30 days, you do not owe us for that time. <a href="/contact">Schedule your free strategy call</a> and let us look at your numbers together.</p>
+    <p>OBG offers a free strategy call and backs every engagement with a 30-day profitability guarantee. If we cannot show you a clear path to better outcomes in the first 30 days, you do not owe us for that time. <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Schedule your free strategy call</a> and let us look at your numbers together.</p>
   `,
 }
 

@@ -153,7 +153,7 @@ const post: BlogPost = {
 
 <p>Our <strong>Growth Team OS™</strong> runs every Amazon department your brand needs: catalog, creative, PPC, and operations. We back every engagement with a 30-day profitability guarantee: if we do not increase your profitability in the first 30 days, you get a full refund. No questions asked.</p>
 
-<p>If you want to know whether your product economics actually support a profitable Amazon business — and what it would take to get there — <a href="/contact">book a free strategy call</a>. We will run the numbers with you.</p>
+<p>If you want to know whether your product economics actually support a profitable Amazon business — and what it would take to get there — <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a>. We will run the numbers with you.</p>
   `,
 }
 

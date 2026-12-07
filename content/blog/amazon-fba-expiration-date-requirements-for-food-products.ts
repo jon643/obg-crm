@@ -134,7 +134,7 @@ const post: BlogPost = {
 </ol>
 <p>For margin planning, use the Amazon profit calculator to model contribution by SKU, the FBA storage fee calculator to include inventory-holding costs, and the sales rank checker to monitor demand signals alongside lot aging. Online Brand Growth also offers a 360 Brand Protection program for unauthorized seller removal and MAP enforcement, which can help protect the pricing environment while your team manages close-dated inventory.</p>
 <hr>
-<p>Online Brand Growth combines Amazon catalog management, advertising, logistics, operations, and reimbursement support for brands that need tighter control of profitability. Visit <a href="https://onlinebrandgrowth.com">Online Brand Growth</a> to connect your expiration-date process with a broader Amazon operating plan, then book a free strategy call at /#book-call.</p>
+<p>Online Brand Growth combines Amazon catalog management, advertising, logistics, operations, and reimbursement support for brands that need tighter control of profitability. Visit <a href="https://onlinebrandgrowth.com">Online Brand Growth</a> to connect your expiration-date process with a broader Amazon operating plan, then <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a>.</p>
 `,
 }
 

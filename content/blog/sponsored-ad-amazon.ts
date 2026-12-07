@@ -97,7 +97,7 @@ const post: BlogPost = {
 
     <p>We have built Sponsored Ads systems that took NumNum Baby from $100K to $3M in 18 months and helped Blue Forest Holdings double revenue and triple profit in 12 months. The framework is not complicated. It is sequential, disciplined, and built around what the data actually says — not what any single ad type promises in a pitch deck.</p>
 
-    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better results in the first 30 days, you do not owe us for that time. <a href="/contact">Book your free strategy call</a> and let us look at how your current SP, SB, and SD campaigns are working together — or not.</p>
+    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better results in the first 30 days, you do not owe us for that time. <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Book your free strategy call</a> and let us look at how your current SP, SB, and SD campaigns are working together — or not.</p>
   `,
 }
 

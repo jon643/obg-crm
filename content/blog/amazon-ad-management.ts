@@ -87,7 +87,7 @@ const post: BlogPost = {
 
     <p>Amazon ad management at OBG is a daily practice built on real data interpretation, phase-aware strategy, and the discipline to stop spending on what is not working. We have grown four brands to 7 figures since 2018 using the same framework we bring to every client account. Not by spending more — by spending right.</p>
 
-    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better outcomes within the first 30 days, you do not owe us for that time. <a href="/contact">Schedule your free strategy call</a> and let us walk through what is actually happening in your account right now.</p>
+    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better outcomes within the first 30 days, you do not owe us for that time. <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Schedule your free strategy call</a> and let us walk through what is actually happening in your account right now.</p>
   `,
 }
 

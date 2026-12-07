@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -223,10 +224,12 @@ export default async function BlogPostPage({
                     Ready to Grow on Amazon?
                   </h3>
                   <p className="text-obg-gray text-sm leading-relaxed mb-4">
-                    Book a free strategy call with OBG&apos;s founders. No fluff — just an honest audit of your Amazon presence and a plan to grow it.
+                    Book a free strategy call with OBG&apos;s founders. No fluff, just an honest audit of your Amazon presence and a plan to grow it.
                   </p>
                   <Link
-                    href="/#book-call"
+                    href={BOOKING_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="btn-primary text-sm px-5 py-2.5 w-full text-center block"
                   >
                     Get Your Free Audit
@@ -279,7 +282,9 @@ export default async function BlogPostPage({
               Reading is just the start. Book a free strategy call and let&apos;s audit your Amazon presence, identify your biggest opportunities, and build a plan together.
             </p>
             <Link
-              href="/#book-call"
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-primary text-lg px-9 py-4 inline-block"
             >
               Get Your OBG360 Audit

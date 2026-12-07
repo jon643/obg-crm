@@ -94,7 +94,7 @@ const post: BlogPost = {
     <p>This is why we include 360 Brand Protection™ as a standard part of our Growth Team OS™ for brand partners. It's not a separate service you pay for. It's built into how we manage your Amazon channel. Because you can't optimize a listing that unauthorized sellers are destroying.</p>
 
     <h2>Work With OBG</h2>
-    <p>If you want to see how this would work for your brand, <a href="/#book-call">book a free strategy session</a>. We'll audit your account, identify the fastest wins, and map out exactly how we'll execute. And if we don't increase your profitability in the first 30 days, you don't pay. Zero risk.</p>
+    <p>If you want to see how this would work for your brand, <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy session</a>. We'll audit your account, identify the fastest wins, and map out exactly how we'll execute. And if we don't increase your profitability in the first 30 days, you don't pay. Zero risk.</p>
   `,
 }
 
