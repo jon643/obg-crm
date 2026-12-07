@@ -71,7 +71,7 @@ const post: BlogPost = {
     <p>This patience is hard for brands used to DTC dashboards with real-time data. But Amazon isn't DTC. The attribution model is different. The data latency is different. The decision cadence needs to be different too.</p>
 
     <h2>Work With OBG</h2>
-    <p>If you want to see how this would work for your brand, <a href="/#book-call">book a free strategy session</a>. We'll audit your account, identify the fastest wins, and map out exactly how we'll execute. And if we don't increase your profitability in the first 30 days, you don't pay. Zero risk.</p>
+    <p>If you want to see how this would work for your brand, <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy session</a>. We'll audit your account, identify the fastest wins, and map out exactly how we'll execute. And if we don't increase your profitability in the first 30 days, you don't pay. Zero risk.</p>
   `,
 }
 

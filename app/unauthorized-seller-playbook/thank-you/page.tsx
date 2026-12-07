@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Header from '@/components/layout/Header'
@@ -197,7 +198,9 @@ export default function ThankYouPage() {
 
                 <div className="flex flex-col items-center gap-3">
                   <Link
-                    href="https://www.onlinebrandgrowth.com/#book-call"
+                    href={BOOKING_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="btn-primary text-base px-8 py-4"
                   >
                     <Calendar size={18} />

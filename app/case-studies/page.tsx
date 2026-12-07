@@ -540,7 +540,7 @@ export default function CaseStudiesPage() {
               <p className="text-obg-gray text-lg leading-relaxed mb-10">If you&apos;re looking for a team that can operate your Amazon channel like a business system - not a collection of tactics - let&apos;s talk.</p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary text-base px-8 py-4">Get Your OBG360 Audit</Link>
-                <Link href="/#book-call" className="btn-secondary text-base px-8 py-4">Request an Amazon Growth Audit</Link>
+                <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary text-base px-8 py-4">Request an Amazon Growth Audit</Link>
               </div>
             </AnimatedSection>
           </div>

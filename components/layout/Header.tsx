@@ -1,5 +1,6 @@
 'use client'
 
+import { BOOKING_URL } from '@/lib/booking'
 import { useState, useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
 import Link from 'next/link'
@@ -168,7 +169,9 @@ export default function Header() {
 
         <div className="px-6 pb-8 pt-4 border-t border-obg-blue-light/20">
           <Link
-            href="/#book-call"
+            href={BOOKING_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={() => setMenuOpen(false)}
             className="btn-primary w-full text-center block"
           >
@@ -222,7 +225,9 @@ export default function Header() {
 
           <div className="hidden lg:flex items-center gap-4">
             <Link
-              href="/#book-call"
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-primary text-sm px-5 py-3 whitespace-nowrap"
             >
               <span className="xl:hidden">Get Your Audit</span>

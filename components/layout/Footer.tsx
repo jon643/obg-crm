@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import Link from 'next/link'
 import Image from 'next/image'
 
@@ -141,7 +142,7 @@ export default function Footer() {
             </div>
 
             <div className="mt-6">
-              <Link href="/#book-call" className="btn-primary text-sm px-5 py-3">
+              <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary text-sm px-5 py-3">
                 Get Your Free Audit
               </Link>
             </div>

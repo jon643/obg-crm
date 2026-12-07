@@ -179,7 +179,7 @@ const post: BlogPost = {
 </blockquote>
 <p>Build one master notice with conditional language for a first-time partner and a repeat violator. Capture the worst offender&#39;s evidence, verify the agreement clause, and send the first notice within seven days. That small operating discipline is more useful than sending broad complaints to Amazon that confuse a private MAP rule with marketplace enforcement.</p>
 <hr>
-<p>Online Brand Growth can help monitor reseller offers, document MAP breaches, and coordinate unauthorized seller removal through its 360 Brand Protection program. Visit <a href="https://onlinebrandgrowth.com">Online Brand Growth</a> to discuss your Amazon seller-control workflow and book a free strategy call at /#book-call.</p>
+<p>Online Brand Growth can help monitor reseller offers, document MAP breaches, and coordinate unauthorized seller removal through its 360 Brand Protection program. Visit <a href="https://onlinebrandgrowth.com">Online Brand Growth</a> to discuss your Amazon seller-control workflow and <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a>.</p>
 `,
 }
 

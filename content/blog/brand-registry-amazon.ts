@@ -113,7 +113,7 @@ const post: BlogPost = {
 
 <p>Our <strong>Growth Team OS™</strong> runs every Amazon department your brand needs: catalog management, creative, PPC, and operations. And we back it with a 30-day profitability guarantee: if we do not increase your profitability in the first 30 days, you get a full refund. No questions asked.</p>
 
-<p>If you are ready to stop leaving Brand Registry's most valuable features on the table, <a href="/contact">book a free strategy call</a> and we will show you exactly what the data says about your brand's current position.</p>
+<p>If you are ready to stop leaving Brand Registry's most valuable features on the table, <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a> and we will show you exactly what the data says about your brand's current position.</p>
   `,
 }
 

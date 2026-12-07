@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import Link from 'next/link'
 import AnimatedSection from '@/components/ui/AnimatedSection'
 import SectionLabel from '@/components/ui/SectionLabel'
@@ -25,7 +26,7 @@ export default function WeHateAgencies() {
               the way we run our own brands, and through Stoic Brands we put our own money into
               inventory. Either way we only do well when your channel does.
             </p>
-            <Link href="/#book-call" className="btn-primary">
+            <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">
               Partner With Us
             </Link>
           </AnimatedSection>

@@ -130,7 +130,7 @@ const post: BlogPost = {
 <li><strong>Prepare the Amazon submission.</strong> Make the trademark record, brand name, and product or packaging images consistent.</li>
 <li><strong>Check new seller eligibility.</strong> If the incentive applies, verify the current rules and timing in Seller Central before forecasting the credit.</li>
 </ul>
-<p>Book a free strategy call at /#book-call to review your cost model and enrollment plan.</p>
+<p><a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Book a free strategy call</a> to review your cost model and enrollment plan.</p>
 <hr>
 <p>Online Brand Growth supports Amazon brands with marketplace operations, advertising, listing optimization, and brand-protection work, including unauthorized seller removal and MAP enforcement. If you&#39;re weighing trademark readiness against your Amazon growth plan, visit <a href="https://onlinebrandgrowth.com">Online Brand Growth</a> to discuss your next steps.</p>
 `,

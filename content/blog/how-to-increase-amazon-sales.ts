@@ -98,7 +98,7 @@ const post: BlogPost = {
 
 <p>Our <strong>Growth Team OS™</strong> runs every Amazon department your brand needs — catalog, creative, PPC, and operations. We are not a PPC-only shop. We are the full Amazon department you have been missing. And we back every engagement with a 30-day profitability guarantee: if we do not increase your profitability in the first 30 days, you get a full refund. No questions asked.</p>
 
-<p>If your Amazon sales are not where they should be and you want to know exactly why, <a href="/contact">book a free strategy call</a>. We will run through the diagnostic with you and tell you what we find.</p>
+<p>If your Amazon sales are not where they should be and you want to know exactly why, <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a>. We will run through the diagnostic with you and tell you what we find.</p>
   `,
 }
 

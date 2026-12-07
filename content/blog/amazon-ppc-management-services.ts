@@ -92,7 +92,7 @@ const post: BlogPost = {
 
     <p>We have grown four brands to 7 figures since 2018 using the same framework we bring to every client engagement. Our PPC management is built on real unit economics, TACoS as the north star metric, and phase-appropriate strategy — not generic account maintenance dressed up in reporting decks.</p>
 
-    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better outcomes within the first 30 days, you do not owe us for that time. <a href="/contact">Book your free strategy call</a> and let us show you exactly what we would do with your account.</p>
+    <p>OBG offers a free strategy call and a 30-day profitability guarantee. If we cannot show you a clear path to better outcomes within the first 30 days, you do not owe us for that time. <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">Book your free strategy call</a> and let us show you exactly what we would do with your account.</p>
   `,
 }
 

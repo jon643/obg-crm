@@ -84,7 +84,7 @@ const post: BlogPost = {
 <p>If the paperwork is accurate and the ASIN still hasn&#39;t moved after the expected window, don&#39;t assume Amazon is “just slow.” Check the status report, verify the submission trail, and escalate with the exact ASIN history.</p>
 </blockquote>
 <p>The practical lesson is to budget launch time from first submission to sale-ready inventory, not from approval to approval. That means factoring in document prep, rejection risk, DG enrollment, and the possibility that inventory reaches a fulfillment center before the classification is finished. Brands that do this rarely panic, because they planned for the friction instead of being surprised by it.</p>
-<p>If you need help building a cleaner Amazon operating model around hazmat, catalog risk, and seller-side enforcement, Online Brand Growth can help with account health, launch planning, and protection work that keeps revenue from leaking into preventable problems. Explore <a href="https://onlinebrandgrowth.com">Online Brand Growth</a> for support with Amazon operations, logistics, and brand protection, then book a free strategy call at /#book-call.</p>
+<p>If you need help building a cleaner Amazon operating model around hazmat, catalog risk, and seller-side enforcement, Online Brand Growth can help with account health, launch planning, and protection work that keeps revenue from leaking into preventable problems. Explore <a href="https://onlinebrandgrowth.com">Online Brand Growth</a> for support with Amazon operations, logistics, and brand protection, then <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a>.</p>
 `,
 }
 

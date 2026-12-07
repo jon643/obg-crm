@@ -98,7 +98,7 @@ const post: BlogPost = {
 
 <p>Our <strong>Growth Team OS™</strong> runs every Amazon department your brand needs: catalog, creative, PPC, and operations. And we back it with a 30-day profitability guarantee: if we do not increase your profitability in the first 30 days, you get a full refund. No questions asked.</p>
 
-<p>If you want to see what your SQP data actually says about where your conversion rate sits relative to market — and what that means for your advertising and listing strategy — <a href="/contact">book a free strategy call</a>. The data is there. You just need someone who knows how to use it.</p>
+<p>If you want to see what your SQP data actually says about where your conversion rate sits relative to market — and what that means for your advertising and listing strategy — <a href="https://app.iclosed.io/e/obg/audit-discovery-call" target="_blank" rel="noopener noreferrer">book a free strategy call</a>. The data is there. You just need someone who knows how to use it.</p>
   `,
 }
 

@@ -1,3 +1,4 @@
+import { BOOKING_URL } from '@/lib/booking'
 import type { Metadata } from 'next'
 import { Inter, Sora } from 'next/font/google'
 import Script from 'next/script'
@@ -124,7 +125,7 @@ const organizationSchema = {
     contactType: 'sales',
     telephone: '+1-516-860-8488',
     email: 'growth@onlinebrandgrowth.com',
-    url: `${BASE_URL}/#book-call`,
+    url: BOOKING_URL,
   },
   telephone: '+1-516-860-8488',
   sameAs: [
