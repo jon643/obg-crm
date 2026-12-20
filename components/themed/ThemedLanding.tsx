@@ -199,7 +199,7 @@ function Steps() {
       <div className="lbl">How it starts</div>
       <h2>From application to a ranked plan in 2 calls</h2>
       <p className="lead">
-        About 35 minutes of your time before the audit. 48 hours to your numbers. $0 for brands that qualify. Both
+        About 35 minutes of your time before the audit. 48 hours to your numbers. A $2,500 audit, $0 for brands that qualify. Both
         calls are with Jon and Dan.
       </p>
       <div className="steps">
@@ -516,7 +516,7 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
               <div className="ic" id="apply">
                 <div className="ic-h">
                   <b>Apply for your Profit Audit</b>
-                  <span>It starts with a short 25-minute discovery call.</span>
+                  <span>A $2,500 audit, free for brands that qualify. It starts with a short 25-minute discovery call.</span>
                 </div>
                 <div className="ic-w">
                   <IClosedInline title="Apply for your Profit Audit" height={640} />
@@ -614,7 +614,7 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
       </footer>
 
       <div className="stick">
-        <span>Free Profit Audit for brands that qualify</span>
+        <span>$2,500 Profit Audit, free if you qualify</span>
         <ApplyButton small />
       </div>
     </div>

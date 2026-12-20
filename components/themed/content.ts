@@ -37,7 +37,7 @@ export type ProofKey = keyof typeof PROOF
 export const STEPS: [title: string, body: string, tag?: string][] = [
   ['Apply', 'Answer a few questions about your brand and pick a time.'],
   ['25-minute call', 'Jon and Dan learn where Amazon hurts. You grant view-only access to Seller Central.'],
-  ['Profit Audit in 48 hours', 'Profit by product from your own reports, with fixes ranked by what each is worth.', 'Free'],
+  ['Profit Audit in 48 hours', 'Profit by product from your own reports, with fixes ranked by what each is worth. A $2,500 audit.', 'Free'],
   ['45-minute review', 'We walk you through the findings and the 30/60/90-day plan.', 'Free'],
   ['Your call', 'Work with us, or keep the audit and run it with your own team.'],
 ]
@@ -111,7 +111,7 @@ export const CALL_GETS = [
   'Your Amazon profit, product by product',
   'Every fix ranked by dollars per month',
   'A 30/60/90-day plan, walked through on a review call',
-  'All of it yours to keep, for $0, whether or not we work together',
+  'A $2,500 audit, yours to keep for $0, whether or not we work together',
 ]
 
 export const CAPACITY = 'We only onboard 2 new brands per month, to ensure quality of service and team sanity.'
@@ -170,7 +170,7 @@ export interface Theme {
 
 export const THEMES: Record<ThemeKey, Theme> = {
   hoa: {
-    path: '/head-of-amazon',
+    path: '/lp/head-of-amazon',
     eyebrow: 'Fractional Head of Amazon',
     metaTitle: 'Your Fractional Head of Amazon',
     metaDescription:
@@ -217,7 +217,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     ],
   },
   install: {
-    path: '/90-day-install',
+    path: '/lp/90-day-install',
     eyebrow: 'The 90-Day Install',
     metaTitle: 'The 90-Day Install',
     metaDescription:
@@ -252,7 +252,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     faq: [
       [
         'What do we get before paying anything?',
-        'The Profit Audit: your Amazon profit by product and the fixes ranked by what each is worth per month. It is free for brands that qualify, and you keep it.',
+        'The Profit Audit: your Amazon profit by product and the fixes ranked by what each is worth per month. It is a $2,500 audit, free for brands that qualify, and you keep it.',
       ],
       [
         'Does AI run our account?',
@@ -276,7 +276,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     ],
   },
   audit: {
-    path: '/profit-audit',
+    path: '/lp/profit-audit',
     eyebrow: 'The Profit Audit',
     metaTitle: 'The Amazon Profit Audit',
     metaDescription:
@@ -310,7 +310,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     faq: [
       [
         'Why is it free?',
-        'It is how we decide whether we can grow your brand, and how you judge our work before paying for any. If either side says no, you keep the audit.',
+        'The audit is priced at $2,500. We waive it for brands that qualify, because it is how we decide whether we can grow your brand and how you judge our work before paying for any. If either side says no, you keep the audit.',
       ],
       [
         'Is it safe to give you access?',
