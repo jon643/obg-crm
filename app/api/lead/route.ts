@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { syncToActiveCampaign } from '@/lib/activecampaign'
 
 /**
  * POST /api/lead
@@ -39,9 +40,6 @@ interface LeadPayload {
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-const AC_API_URL = process.env.AC_API_URL || 'https://onlinebrandgrowth.api-us1.com'
-const AC_API_KEY = process.env.AC_API_KEY || ''
-const AC_LIST_ID = process.env.AC_LIST_ID || '3'
 const AC_TAG_ID = process.env.AC_TAG_ID || '2'
 
 // Map a submission's `source` to the ActiveCampaign tag that triggers its
@@ -62,91 +60,6 @@ const TAG_BY_SOURCE: Record<string, number> = {
 const LANDING_TAG_ENV: Record<string, string | undefined> = {
   'obg-audit-lp': process.env.AC_TAG_OBG_AUDIT_LP,
   'stoic-apply-lp': process.env.AC_TAG_STOIC_APPLY_LP,
-}
-
-async function syncToActiveCampaign(
-  firstName: string,
-  email: string,
-  tagId: number | null,
-  note?: string,
-): Promise<{ ok: boolean; contactId?: string; error?: string }> {
-  if (!AC_API_KEY) {
-    return { ok: false, error: 'AC_API_KEY not configured' }
-  }
-
-  const headers = {
-    'Api-Token': AC_API_KEY,
-    'Content-Type': 'application/json',
-    Accept: 'application/json',
-  }
-
-  try {
-    // 1) Create or update the contact (sync is idempotent on email)
-    const syncRes = await fetch(`${AC_API_URL}/api/3/contact/sync`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({ contact: { email, firstName } }),
-    })
-
-    if (!syncRes.ok) {
-      const errText = await syncRes.text().catch(() => '')
-      return { ok: false, error: `contact/sync ${syncRes.status}: ${errText.slice(0, 200)}` }
-    }
-
-    const syncData = (await syncRes.json()) as { contact?: { id: string } }
-    const contactId = syncData.contact?.id
-    if (!contactId) {
-      return { ok: false, error: 'contact/sync returned no contact id' }
-    }
-
-    // 2) Subscribe them to the list (status: 1 = active subscriber).
-    // AC returns 422 on duplicate subscriptions -- that's fine.
-    const listRes = await fetch(`${AC_API_URL}/api/3/contactLists`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({
-        contactList: { list: Number(AC_LIST_ID), contact: Number(contactId), status: 1 },
-      }),
-    })
-    if (!listRes.ok && listRes.status !== 422) {
-      const errText = await listRes.text().catch(() => '')
-      console.warn('[lead] contactLists', listRes.status, errText.slice(0, 200))
-    }
-
-    // 2b) Attach the application answers as a note on the contact.
-    if (note) {
-      const noteRes = await fetch(`${AC_API_URL}/api/3/notes`, {
-        method: 'POST',
-        headers,
-        body: JSON.stringify({ note: { note, relid: Number(contactId), reltype: 'Subscriber' } }),
-      })
-      if (!noteRes.ok) {
-        const errText = await noteRes.text().catch(() => '')
-        console.warn('[lead] notes', noteRes.status, errText.slice(0, 200))
-      }
-    }
-
-    // 3) Apply the trigger tag -- this is what fires the automation.
-    if (tagId === null) return { ok: true, contactId }
-    const tagRes = await fetch(`${AC_API_URL}/api/3/contactTags`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({
-        contactTag: { contact: Number(contactId), tag: tagId },
-      }),
-    })
-    if (!tagRes.ok && tagRes.status !== 422) {
-      const errText = await tagRes.text().catch(() => '')
-      console.warn('[lead] contactTags', tagRes.status, errText.slice(0, 200))
-    }
-
-    return { ok: true, contactId }
-  } catch (err) {
-    return {
-      ok: false,
-      error: err instanceof Error ? err.message : 'unknown AC error',
-    }
-  }
 }
 
 export async function POST(req: NextRequest) {
