@@ -82,17 +82,17 @@ export const HIRE_VS: string[][] = [
   ['', 'Junior hire', 'Experienced hire', 'OBG'],
   ['Cost per year', 'About $80K plus benefits', '$100K+ plus benefits', 'Less than 1 experienced hire'],
   ['Who you get', '1 person, learning on your account', '1 person', '2 senior operators plus specialists'],
-  ['Ads, catalog and logistics', 'Whatever 1 person can reach', 'Whatever 1 person can reach', 'A specialist for each'],
+  ['Ads and creative, catalog, logistics, strategy', 'Whatever 1 person can reach', 'Whatever 1 person can reach', 'A specialist for each'],
   ['If they quit', 'You start over', 'You start over', 'The team and the playbook stay'],
   ['Time to a plan', 'After hiring and ramp-up', 'After hiring and ramp-up', '48 hours after your first call'],
   ['Commitment', 'Salary, benefits, severance', 'Salary, benefits, severance', 'Month to month'],
 ]
 
 export const OWNS: [title: string, body: string][] = [
-  ['The P&L', 'Contribution profit by ASIN: what you keep after fees, ads, refunds and product cost.'],
-  ['Advertising', 'A breakeven ACOS for each product from your real margins. Every campaign is held to it.'],
+  ['Ads and creative', 'A breakeven ACOS for each product from your real margins, and the images and video that earn the click.'],
   ['Catalog', 'Titles, images, keyword fields and A+ Content checked against the products that outrank you.'],
-  ['Inventory', 'Days of cover sized per product, so stock never costs you search placement.'],
+  ['Logistics', 'Days of cover sized per product, so stock never costs you search placement.'],
+  ['Strategy', 'Which products to push, fix or cut, decided from what each one earns after every fee.'],
 ]
 
 export const PHASES: [title: string, body: string][] = [
@@ -126,7 +126,7 @@ const Q = {
   ],
   work: [
     'Who works on my account?',
-    'Jon and Dan lead it, with OBG specialists in ads, catalog and logistics. Every action is taken by an OBG employee. Nothing is outsourced.',
+    'Jon and Dan lead the strategy, with OBG specialists in ads and creative, catalog and logistics. Every action is taken by an OBG employee. Nothing is outsourced.',
   ],
   pay: [
     'How are you paid?',
@@ -178,25 +178,25 @@ export const THEMES: Record<ThemeKey, Theme> = {
     headlines: [
       [
         'Amazon is a 4-person job. Get the whole team for less than 1 experienced hire.',
-        'A junior Amazon manager costs about $80K a year. An experienced one costs $100K+, and still cannot cover ads, catalog, logistics and profit alone. OBG gives you 2 senior operators and the specialists behind them.',
+        'A junior Amazon manager costs about $80K a year. An experienced one costs $100K+, and still cannot cover ads and creative, catalog, logistics and strategy alone. OBG gives you 2 senior operators and the specialists behind them.',
       ],
       [
         'Stop asking one $80K hire to do 4 jobs on Amazon',
-        'Ads, catalog, logistics and profit each need a specialist. OBG gives you all 4, led by 2 senior operators, for less than 1 experienced hire.',
+        'Ads and creative, catalog, logistics and strategy each need a specialist. OBG gives you all 4, led by 2 senior operators, for less than 1 experienced hire.',
       ],
       [
         'Get a Head of Amazon and the team behind them, without the $100K+ hire',
-        '2 senior operators own your Amazon P&L. Specialists in ads, catalog and logistics do the work inside your Seller Central account.',
+        '2 senior operators set your Amazon strategy. Specialists in ads and creative, catalog and logistics do the work inside your Seller Central account.',
       ],
       [
         '$80K buys a junior Amazon manager. The same budget buys our senior team.',
-        'Jon and Dan have managed $450M+ in Amazon revenue. They lead your channel, with specialists in ads, catalog and logistics behind them.',
+        'Jon and Dan have managed $450M+ in Amazon revenue. They lead your channel, with specialists in ads and creative, catalog and logistics behind them.',
       ],
     ],
     pick: 0,
     bullets: [
-      '2 senior operators who own your Amazon P&L',
-      'Specialists in ads, catalog and logistics included',
+      '2 senior operators who set your Amazon strategy',
+      'Specialists in ads and creative, catalog and logistics included',
       'Measured on contribution profit, reported twice a week',
       'Month to month. No long-term contract.',
     ],
@@ -208,7 +208,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
       Q.pay,
       [
         'Why not just hire in-house?',
-        'You can, once Amazon is big enough to justify several roles. Until then, 1 person rarely covers ads, catalog, logistics and profit well, and the knowledge leaves when they do.',
+        'You can, once Amazon is big enough to justify several roles. Until then, 1 person rarely covers ads and creative, catalog, logistics and strategy well, and the knowledge leaves when they do.',
       ],
       Q.lock,
       Q.keep,
