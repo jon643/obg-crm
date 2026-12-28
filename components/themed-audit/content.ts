@@ -1,0 +1,332 @@
+// Copy for the 3 audit-first duplicates of the themed ad landing pages
+// (/lp/*). Same angles as components/themed, with the free audit as the offer.
+// Contract length, audit timing and minimum revenue live in facts.ts.
+import { AUDIT_TIME, MIN_REVENUE, TERMS, type ThemeKey } from './facts'
+
+export type { ThemeKey }
+export type QA = [question: string, answer: string]
+
+export const STATS: [value: string, label: string][] = [
+  ['$450M+', 'Amazon revenue managed'],
+  ['500+', 'brands managed'],
+  ['25+ years', 'combined Amazon experience'],
+  ['100%', 'in-house team'],
+]
+
+export const LOGOS = [
+  'num-num',
+  'neutralyze',
+  'core-fiber',
+  'gold-collagen',
+  'irn-bru',
+  'wavian',
+  'original-grain',
+  'popflex',
+  'sgt-knots',
+  'theralast',
+  'stacked-skincare',
+]
+
+export const PROOF = {
+  numnum: ['30x', 'NumNum Baby', '$100K to $3M a year on Amazon in 18 months, then an 8-figure exit.'],
+  defense: ['3.4x', 'Self-defense product brand', 'Contribution profit up 3.4x, from $230K to $780K, over 2.5 years.'],
+  neutralyze: ['0 to 7 figures', 'Neutralyze, our own brand', 'Built from launch to 7 figures in its first year.'],
+  cocktail: ['2x', 'Cocktail mixer brand', 'Revenue doubled year over year with ads under 4% of sales.'],
+  pet: ['+44%', 'Pet supplement brand', 'Net profit up 44% in 30 days, with ad spend cut 40%.'],
+} as const
+export type ProofKey = keyof typeof PROOF
+
+export const STEPS: [title: string, body: string, tag?: string][] = [
+  ['Pick a time', 'Answer a few questions about your brand and choose a slot.'],
+  [
+    '25-minute intro call',
+    'You tell Jon and Dan what is bugging you most about Amazon. We confirm you qualify and you grant view-only access.',
+  ],
+  [
+    `Your Profit Audit in ${AUDIT_TIME}`,
+    'All 10 sections, from your own reports, with fixes ranked by what each is worth. A $2,500 audit.',
+    'Free',
+  ],
+  ['45-minute walkthrough', 'We take you through the findings and the 90-day plan.', 'Free'],
+  ['You decide who does it', 'Run the plan with your own team, or have us run it. The audit is yours either way.'],
+]
+
+export const TESTIMONIALS: [quote: string, name: string, role: string][] = [
+  [
+    "OBG literally 30X'd our Amazon sales in less than 18 months - from $100K to $3M per year. This growth enabled us to scale into retail and ultimately exit the business.",
+    'Doug Gonterman',
+    'Founder, NumNum Baby',
+  ],
+  [
+    'We were leaving so much potential on the table. OBG reoptimized our listings, restructured PPC, and implemented strategies that increased our contribution margin.',
+    'Lynn Cartwright',
+    'N.A. Business Director, Minerva Research Labs',
+  ],
+]
+
+export const ACCESS: [lead: string, rest: string][] = [
+  ['View-only.', 'We cannot change a bid, a price or a listing.'],
+  ['No financial access.', 'Bank, tax and payment settings stay closed to us.'],
+  ['No password sharing.', 'You invite us as a user. Your login stays yours.'],
+  ['No account linking.', 'This does not create a related-account association.'],
+  ['Remove us in 1 click.', 'It takes effect immediately.'],
+]
+
+/** The "Contract" row is added per page, from TERMS. */
+export const VERSUS: string[][] = [
+  ['', 'Typical agency', 'OBG'],
+  [
+    'How they are paid',
+    'A percentage of your ad spend',
+    'Built around your contribution profit above an agreed baseline',
+  ],
+  [
+    'Who does the work',
+    'An account manager with 40+ brands',
+    '2 senior operators and in-house specialists. 2 new brands a month.',
+  ],
+  [
+    'Where the work lives',
+    "Sometimes in the agency's accounts",
+    'In your Seller Central and ad accounts. You keep all of it.',
+  ],
+  ['What gets reported', 'Impressions, clicks and ACOS', 'Profit by product, twice a week'],
+]
+
+export const HIRE_VS: string[][] = [
+  ['', 'Junior hire', 'Experienced hire', 'OBG'],
+  ['Cost per year', 'About $80K plus benefits', '$100K+ plus benefits', 'Less than 1 experienced hire'],
+  ['Who you get', '1 person, learning on your account', '1 person', '2 senior operators plus specialists'],
+  [
+    'Ads and creative, catalog, logistics, strategy',
+    'Whatever 1 person can reach',
+    'Whatever 1 person can reach',
+    'A specialist for each',
+  ],
+  ['If they quit', 'You start over', 'You start over', 'The team and the playbook stay'],
+  ['Time to a plan', 'After hiring and ramp-up', 'After hiring and ramp-up', `${AUDIT_TIME}, in your free audit`],
+  ['Commitment', 'Salary, benefits, severance', 'Salary, benefits, severance', 'Month to month'],
+]
+
+export const OWNS: [title: string, body: string][] = [
+  [
+    'Ads and creative',
+    'A breakeven ACOS for each product from your real margins, and the images and video that earn the click.',
+  ],
+  ['Catalog', 'Titles, images, keyword fields and A+ Content checked against the products that outrank you.'],
+  ['Logistics', 'Days of cover sized per product, so stock never costs you search placement.'],
+  ['Strategy', 'Which products to push, fix or cut, decided from what each one earns after every fee.'],
+]
+
+export const PHASES: [title: string, body: string][] = [
+  ['Days 1 to 30: fix', 'Stop the losses. Campaigns to breakeven, listings rebuilt, inventory orders placed.'],
+  ['Days 31 to 60: grow and train', 'Win the search terms you can win. Your team starts working from our SOPs.'],
+  ['Days 61 to 90: install', 'SOPs and Claude skills handed over. Your team runs them with us watching.'],
+]
+
+/**
+ * The Claude skills handed over in the 90-Day Install, by category. Add a line
+ * here and it shows on the page. List only skills OBG really has: there is no
+ * week-to-week PPC management skill yet, only launch planning.
+ */
+export const SKILLS: [title: string, body: string][] = [
+  [
+    'Listing optimization',
+    "Titles, bullets, descriptions, backend keywords and attributes, written to Amazon's current rules.",
+  ],
+  ['Catalog management', 'New listings, variation families, listing errors, and the upload files Amazon needs.'],
+  ['PPC launch planning', 'Launch keywords, competitor products to target, and the campaign plan for each listing.'],
+  [
+    'Images and A+ Content',
+    'What each image has to say, the A+ layout, and a quality check before anything goes live.',
+  ],
+  [
+    'Daily listing checks',
+    'Whether every variation shows correctly on Amazon.com, and whether you lost the Featured Offer.',
+  ],
+  ['Full account audit', 'The same 10-section audit you start with, so your team can run it again.'],
+]
+
+export const AFTER_90: [title: string, body: string][] = [
+  ['We keep running it', 'Same team, month to month.'],
+  ['Done-with-you', 'Your team runs it. We review, advise and keep the skills current.'],
+  ['Hybrid', 'Split the work between your team and ours.'],
+]
+
+export const AUDIT_GETS = [
+  'Your Amazon profit, product by product',
+  'The searches you can win, and the ads that lose money',
+  'Every fix ranked by dollars per month',
+  'A 90-day plan, walked through with Jon and Dan',
+  'Yours to keep for $0, whether or not we work together',
+]
+
+export const CAPACITY = 'We only onboard 2 new brands per month, to ensure quality of service and team sanity.'
+
+const Q = {
+  free: [
+    'Why is the audit free?',
+    'The audit is priced at $2,500. We waive it for brands that qualify, because it is how we decide whether we can grow your brand and how you judge our work before paying for any. If either side says no, you keep the audit.',
+  ],
+  who: [
+    'Which brands qualify for the free audit?',
+    `US consumer brands doing ${MIN_REVENUE}+ a year across all channels, with 10 to 100 SKUs and their own Seller Central account. We do not work with resellers or pre-launch brands.`,
+  ],
+  work: [
+    'Who works on my account?',
+    'Jon and Dan lead the strategy, with OBG specialists in ads and creative, catalog and logistics. Every action is taken by an OBG employee. Nothing is outsourced.',
+  ],
+  pay: [
+    'How are you paid?',
+    'Our fees are built around contribution profit above the baseline we set together at the start. We are not paid a percentage of your ad spend.',
+  ],
+  keep: [
+    'What do we keep if we stop?',
+    'Everything. The work happens in your own Seller Central and ad accounts, so the campaigns, listings and data stay with you.',
+  ],
+  two: [
+    'Why only 2 new brands a month?',
+    'Onboarding is hands-on and led by Jon and Dan. 2 a month keeps the quality of service high and the team sane.',
+  ],
+  agency: [
+    'How is this different from our last agency?',
+    `You see the work before you decide anything: the audit comes first and it is free. Month to month from day 1. Fees built around your profit, not your ad spend. Senior operators on your account, not an account manager with 40 other brands. All work happens in your own accounts, so you keep everything.`,
+  ],
+  link: [
+    'Will this link our Amazon account to yours?',
+    "No. You add us through Amazon's user permissions for service providers. It does not create a related-account association, and you can remove us at any time.",
+  ],
+} satisfies Record<string, QA>
+
+export interface Theme {
+  path: string
+  eyebrow: string
+  metaTitle: string
+  metaDescription: string
+  headline: string
+  sub: string
+  /** The audit promise, right under the subheadline. */
+  offer: [lead: string, rest: string]
+  auditTitle: string
+  bullets: string[]
+  proof: ProofKey[]
+  foundersTitle: string
+  faq: QA[]
+}
+
+export const THEMES: Record<ThemeKey, Theme> = {
+  hoa: {
+    path: '/lp/head-of-amazon',
+    eyebrow: 'Fractional Head of Amazon',
+    metaTitle: 'Your Fractional Head of Amazon',
+    metaDescription: `2 senior Amazon operators and the specialists behind them, for less than 1 experienced hire. Start with a free audit of your Amazon account. ${TERMS.hoa.meta}`,
+    headline: 'Amazon is a 4-person job. Get the whole team for less than 1 experienced hire.',
+    sub: 'A junior Amazon manager costs about $80K a year. An experienced one costs $100K+, and still cannot cover ads and creative, catalog, logistics and strategy alone. OBG gives you 2 senior operators and the specialists behind them.',
+    offer: [
+      'See what that team finds in your account first, free.',
+      'You get a full Profit Audit: 10 sections from your own data, with every fix ranked by what it is worth. Specific enough to run without us.',
+    ],
+    auditTitle: 'See the work before you hire anyone',
+    bullets: [
+      '2 senior operators who set your Amazon strategy',
+      'Specialists in ads and creative, catalog and logistics included',
+      'Measured on contribution profit, reported twice a week',
+      TERMS.hoa.bullet,
+    ],
+    proof: ['numnum', 'defense', 'neutralyze'],
+    foundersTitle: 'The 2 people who run your channel',
+    faq: [
+      Q.free,
+      Q.agency,
+      Q.work,
+      Q.pay,
+      [
+        'Why not just hire in-house?',
+        'You can, once Amazon is big enough to justify several roles. Until then, 1 person rarely covers ads and creative, catalog, logistics and strategy well, and the knowledge leaves when they do.',
+      ],
+      TERMS.hoa.faq,
+      Q.keep,
+      Q.who,
+      Q.two,
+    ],
+  },
+  install: {
+    path: '/lp/90-day-install',
+    eyebrow: 'The 90-Day Install',
+    metaTitle: 'The 90-Day Install',
+    metaDescription: `We fix your Amazon channel, train your team and install the AI systems we run it with, in 90 days. Start with a free audit of your Amazon account. ${TERMS.install.meta}`,
+    headline: 'We fix your Amazon channel, train your team, and install the AI systems we run it with. In 90 days.',
+    sub: `Our operators do the fixes inside your account. Then we train your team on our SOPs and hand over the Claude skills we use every week. It is a 90-day engagement, and everything we build stays with you.`,
+    offer: [
+      'It starts with your free Profit Audit.',
+      'You get 10 sections from your own data and the 90-day plan itself, with every fix ranked by what it is worth. Yours to keep, whatever you decide.',
+    ],
+    auditTitle: 'Your 90-day plan comes out of this audit',
+    bullets: [
+      'Fixed: the profit leaks your audit finds, by our operators',
+      'Trained: your team, on the SOPs we run every week',
+      'Installed: our Claude skills for listings, catalog, PPC launches, images, daily checks and audits',
+      TERMS.install.bullet,
+    ],
+    proof: ['pet', 'cocktail', 'defense'],
+    foundersTitle: 'The 2 people who lead your install',
+    faq: [
+      [
+        'What do we get before paying anything?',
+        'The full Profit Audit: 10 sections on your account, profit by product, and the fixes ranked by what each is worth per month. It is a $2,500 audit, free for brands that qualify, and you keep it.',
+      ],
+      [
+        'Does AI run our account?',
+        'No. OBG operators do the work. The Claude skills run recurring checks faster, and a person reviews every one.',
+      ],
+      TERMS.install.faq,
+      [
+        'Is 90 days enough?',
+        "It is enough to work the audit's plan in order of profit impact. One pet supplement brand saw net profit up 44% in the first 30 days.",
+      ],
+      ['Do we need Claude?', 'Yes, for the handover. Your team needs Claude to run the skills after day 90.'],
+      [
+        'What happens on day 91?',
+        'The plan is installed and you choose: we keep running the channel, your team runs it with our review, or a hybrid. All 3 are month to month.',
+      ],
+      Q.keep,
+      Q.two,
+    ],
+  },
+  audit: {
+    path: '/lp/profit-audit',
+    eyebrow: 'The Profit Audit',
+    metaTitle: 'The Amazon Profit Audit',
+    metaDescription: `A free 10-section audit of your Amazon account: what each product really earns, and every fix ranked by what it is worth. Ready ${AUDIT_TIME} after you give us view-only access. Free for brands that qualify.`,
+    headline: 'This brand sold $835K on Amazon and kept 9%. Find out what you keep.',
+    sub: 'Fees, ads and returns took the rest, and 3 best sellers were losing money. The sales dashboard showed none of it.',
+    offer: [
+      'Get the same audit of your account, free.',
+      `You get 10 sections from your own data: what each product really earns, what is costing you profit, and every fix ranked by what it is worth. Ready ${AUDIT_TIME} after you give us view-only access.`,
+    ],
+    auditTitle: '10 sections. Every one ends in something you can act on.',
+    bullets: [
+      'Profit by product, after every fee, ad and return',
+      'Fixes ranked by dollars per month',
+      'Yours to keep, whether or not we work together',
+    ],
+    proof: ['pet', 'cocktail', 'numnum'],
+    foundersTitle: 'The 2 people who build your audit',
+    faq: [
+      Q.free,
+      [
+        'Is it safe to give you access?',
+        "Access is view-only through Amazon's own user permissions. We cannot change anything, we never see bank or tax settings, and you can remove us in 1 click.",
+      ],
+      Q.link,
+      [
+        'How much of our time does it take?',
+        'About 35 minutes before the audit: a 25-minute call and about 10 minutes to grant access. Then a 45-minute review call.',
+      ],
+      Q.who,
+      ['What if we do not hire you?', 'You keep the audit and can remove our access the same day.'],
+      TERMS.audit.faq,
+      Q.two,
+    ],
+  },
+}
