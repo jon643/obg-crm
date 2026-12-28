@@ -76,11 +76,6 @@ export const ACCESS: [lead: string, rest: string][] = [
 export const VERSUS: string[][] = [
   ['', 'Typical agency', 'OBG'],
   [
-    'How they are paid',
-    'A percentage of your ad spend',
-    'Built around your contribution profit above an agreed baseline',
-  ],
-  [
     'Who does the work',
     'An account manager with 40+ brands',
     '2 senior operators and in-house specialists. 2 new brands a month.',
@@ -166,7 +161,7 @@ export const CAPACITY = 'We only onboard 2 new brands per month, to ensure quali
 const Q = {
   free: [
     'Why is the audit free?',
-    'The audit is priced at $2,500. We waive it for brands that qualify, because it is how we decide whether we can grow your brand and how you judge our work before paying for any. If either side says no, you keep the audit.',
+    'It is a $2,500 audit, free for brands that qualify. It is how we decide whether we can grow your brand, and how you judge our work before you decide anything. If either side says no, you keep the audit.',
   ],
   who: [
     'Which brands qualify for the free audit?',
@@ -175,10 +170,6 @@ const Q = {
   work: [
     'Who works on my account?',
     'Jon and Dan lead the strategy, with OBG specialists in ads and creative, catalog and logistics. Every action is taken by an OBG employee. Nothing is outsourced.',
-  ],
-  pay: [
-    'How are you paid?',
-    'Our fees are built around contribution profit above the baseline we set together at the start. We are not paid a percentage of your ad spend.',
   ],
   keep: [
     'What do we keep if we stop?',
@@ -190,7 +181,7 @@ const Q = {
   ],
   agency: [
     'How is this different from our last agency?',
-    `You see the work before you decide anything: the audit comes first and it is free. Month to month from day 1. Fees built around your profit, not your ad spend. Senior operators on your account, not an account manager with 40 other brands. All work happens in your own accounts, so you keep everything.`,
+    `You see the work before you decide anything: the audit comes first and it is free. Month to month from day 1. Senior operators on your account, not an account manager with 40 other brands. All work happens in your own accounts, so you keep everything.`,
   ],
   link: [
     'Will this link our Amazon account to yours?',
@@ -239,7 +230,6 @@ export const THEMES: Record<ThemeKey, Theme> = {
       Q.free,
       Q.agency,
       Q.work,
-      Q.pay,
       [
         'Why not just hire in-house?',
         'You can, once Amazon is big enough to justify several roles. Until then, 1 person rarely covers ads and creative, catalog, logistics and strategy well, and the knowledge leaves when they do.',
@@ -272,7 +262,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     foundersTitle: 'The 2 people who lead your install',
     faq: [
       [
-        'What do we get before paying anything?',
+        'What do we get before we commit to anything?',
         'The full Profit Audit: 10 sections on your account, profit by product, and the fixes ranked by what each is worth per month. It is a $2,500 audit, free for brands that qualify, and you keep it.',
       ],
       [
