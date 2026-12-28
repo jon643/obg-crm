@@ -17,7 +17,7 @@ const models = [
       ['Commitment', 'Month to month'],
       ['Best for', 'Brands that want to own the channel and its margin'],
     ],
-    cta: 'Get Your OBG360 Audit',
+    cta: 'Get My Free OBG360™ Audit',
     href: '/fractional-amazon-operator',
     border: 'border-obg-orange/30 hover:border-obg-orange/60',
     accent: 'text-obg-orange',

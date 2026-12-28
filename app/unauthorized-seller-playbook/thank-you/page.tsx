@@ -204,7 +204,7 @@ export default function ThankYouPage() {
                     className="btn-primary text-base px-8 py-4"
                   >
                     <Calendar size={18} />
-                    Get Your OBG360 Audit
+                    Get My Free OBG360™ Audit
                   </Link>
                   <span className="text-obg-gray text-xs">
                     25 min · Google Meet · You pick the time

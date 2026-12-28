@@ -147,7 +147,7 @@ const post: BlogPost = {
 <h3>How do I avoid the Amazon returns processing fee?</h3>
 <p>Keep each product's return rate below its category threshold. Use the Return Insights dashboard to find products over the line, read the return reasons in the FBA customer returns report, and fix the listing, packaging or product issue behind them.</p>
 <h2>Find Out What Returns Are Costing You</h2>
-<p>The Amazon returns processing fee is rarely the largest fee on an account, but it points straight at the products where the listing and the product disagree. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews returns, fees and inventory alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>The Amazon returns processing fee is rarely the largest fee on an account, but it points straight at the products where the listing and the product disagree. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews returns, fees and inventory alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

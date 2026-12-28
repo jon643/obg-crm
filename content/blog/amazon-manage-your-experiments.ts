@@ -155,7 +155,7 @@ const post: BlogPost = {
 <h3>Does Manage Your Experiments cost anything?</h3>
 <p>No. The tool is free for brands enrolled in Brand Registry that sell on a Professional selling plan.</p>
 <h2>Put Your Listing Decisions on Evidence</h2>
-<p>Manage Your Experiments is one of the few places on Amazon where a brand can get a clean answer to "did that change work." Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews your listings, advertising, inventory and account health, and shows which products have the traffic to test and what we would test first, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>Manage Your Experiments is one of the few places on Amazon where a brand can get a clean answer to "did that change work." Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews your listings, advertising, inventory and account health, and shows which products have the traffic to test and what we would test first, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

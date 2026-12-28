@@ -93,7 +93,7 @@ const post: BlogPost = {
 <h3>Does the end of commingling stop unauthorized sellers?</h3>
 <p>No. It makes each seller's units traceable, but a reseller with genuine product can still list on your ASIN by applying Amazon barcode labels. Removing them takes supply chain control and trademark enforcement.</p>
 <h2>Get Your Barcode Setup and Seller List Checked</h2>
-<p>The end of Amazon commingled inventory removed a risk brands could not control and left a short list of things they can: the Brand Registry role on the selling account, the barcode type on each SKU and the sellers sharing each listing. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. Our free OBG360 audit of your Seller Central account reviews those settings alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>The end of Amazon commingled inventory removed a risk brands could not control and left a short list of things they can: the Brand Registry role on the selling account, the barcode type on each SKU and the sellers sharing each listing. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews those settings alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

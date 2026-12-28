@@ -14,7 +14,7 @@ interface Props {
  * widget.js finds every .iclosed-widget element, including ones added later
  * (it watches the DOM), and injects the booking iframe into it.
  */
-export default function IClosedInline({ title = 'Free Audit Discovery Call', height = 620, className = '' }: Props) {
+export default function IClosedInline({ title = 'Book your free OBG360™ Amazon Channel Audit call', height = 620, className = '' }: Props) {
   return (
     <>
       <div

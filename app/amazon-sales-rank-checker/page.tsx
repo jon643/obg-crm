@@ -160,7 +160,7 @@ export default function SalesRankCheckerPage() {
               Our founders will audit your account, benchmark your rank against competitors, and show you exactly where the growth is hiding.
             </p>
             <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary text-lg px-9 py-4 inline-block">
-              Get Your OBG360 Audit
+              Get My Free OBG360™ Audit
             </Link>
           </div>
         </section>

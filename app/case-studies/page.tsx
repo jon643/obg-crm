@@ -312,7 +312,7 @@ const caseStudies = [
     model: 'Managed Services',
     headline: 'Pet Supplement Brand Cut Ad Spend 40% and Grew Net Profit 44% in the First 30 Days',
     summary:
-      "This established pet supplement brand had lost half its Amazon sales in seven months as the social media wave behind it faded. Advertising costs kept climbing while returns fell, and profit was shrinking faster than revenue. Our OBG360 audit found the waste, and the first 30 days of the engagement went straight at it. Profit rose 44% in the first month on nearly flat revenue.",
+      "This established pet supplement brand had lost half its Amazon sales in seven months as the social media wave behind it faded. Advertising costs kept climbing while returns fell, and profit was shrinking faster than revenue. Our OBG360™ Amazon Channel Audit found the waste, and the first 30 days of the engagement went straight at it. Profit rose 44% in the first month on nearly flat revenue.",
     metrics: [
       { stat: '+44%', label: 'net profit', detail: 'first month vs the month before' },
       { stat: '-40%', label: 'ad spend', detail: 'in the first month' },
@@ -335,7 +335,7 @@ const caseStudies = [
     ],
     whatWeDid: [
       {
-        title: 'Started with a full OBG360 audit',
+        title: 'Started with a full OBG360™ Amazon Channel Audit',
         bullets: [
           "Rebuilt true contribution profit by product and set a breakeven ACoS for each product family.",
           "Identified the specific campaigns losing money and the dollar cost of each.",
@@ -539,7 +539,7 @@ export default function CaseStudiesPage() {
               <h2 className="text-white mb-4">Want Results Like This?</h2>
               <p className="text-obg-gray text-lg leading-relaxed mb-10">If you&apos;re looking for a team that can operate your Amazon channel like a business system - not a collection of tactics - let&apos;s talk.</p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary text-base px-8 py-4">Get Your OBG360 Audit</Link>
+                <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary text-base px-8 py-4">Get My Free OBG360™ Audit</Link>
                 <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary text-base px-8 py-4">Request an Amazon Growth Audit</Link>
               </div>
             </AnimatedSection>

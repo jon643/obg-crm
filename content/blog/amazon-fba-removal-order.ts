@@ -162,7 +162,7 @@ const post: BlogPost = {
 <h3>Does Amazon charge the removal fee when I create the order?</h3>
 <p>No. For orders created on or after March 1, 2026, Amazon charges removal and disposal fees per unit as each unit is removed or disposed of. The charges appear in Payments under Transaction view.</p>
 <h2>Find Out What Your Slow Inventory Should Do Next</h2>
-<p>An Amazon FBA removal order is easy to create and easy to get wrong, because the form does not ask what the units are worth or who will sell them next. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews inventory age, unfulfillable stock and your automated removal settings alongside listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>An Amazon FBA removal order is easy to create and easy to get wrong, because the form does not ask what the units are worth or who will sell them next. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews inventory age, unfulfillable stock and your automated removal settings alongside listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

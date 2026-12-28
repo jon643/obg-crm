@@ -195,7 +195,7 @@ const post: BlogPost = {
 <h3>Where do I find Brand Tailored Promotions in Seller Central?</h3>
 <p>In Seller Central, open the Advertising menu and select Brand Tailored Promotions, then click Create a tailored promotion. The start date must be at least 48 hours in the future, and the promotion can run for up to 90 days.</p>
 <h2>See Where Your Discounts Are Going</h2>
-<p>Amazon Brand Tailored Promotions pay off when the discount, the audience and the product margin are chosen together, and most accounts are running public discounts that nobody has measured that way. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews your promotions, pricing and fees alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>Amazon Brand Tailored Promotions pay off when the discount, the audience and the product margin are chosen together, and most accounts are running public discounts that nobody has measured that way. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews your promotions, pricing and fees alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

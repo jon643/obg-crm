@@ -146,7 +146,7 @@ const post: BlogPost = {
 <h3>How long does it take to improve an IPI score?</h3>
 <p>Fixing stranded inventory can move the score within a few weeks. Changes to excess inventory and sell-through take longer, and a full cleanup usually needs about a quarter to be reflected because of the three-month lookback.</p>
 <h2>Find Out What Is Holding Your Score Down</h2>
-<p>Your Amazon IPI score comes down to how much you send, how fast it sells and whether the listings behind it are live. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews inventory health, storage fees and replenishment alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>Your Amazon IPI score comes down to how much you send, how fast it sells and whether the listings behind it are live. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews inventory health, storage fees and replenishment alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

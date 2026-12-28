@@ -10,7 +10,7 @@ const paths = [
     title: 'Your Fractional Amazon Operator',
     blurb: 'Keep your own Seller Central account. Our senior team runs the channel for a monthly fee.',
     points: ['SEO, ads, logistics and operations', 'Founder-led and 100% in-house', 'Month to month from the start'],
-    cta: 'Get Your OBG360 Audit',
+    cta: 'Get My Free OBG360™ Audit',
     href: '/fractional-amazon-operator',
     accent: 'border-obg-orange/40 hover:border-obg-orange',
     eyebrowCls: 'text-obg-orange',

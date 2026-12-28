@@ -175,7 +175,7 @@ export default function Header() {
             onClick={() => setMenuOpen(false)}
             className="btn-primary w-full text-center block"
           >
-            Get Your OBG360 Audit
+            Get My Free OBG360™ Audit
           </Link>
         </div>
       </div>
@@ -231,7 +231,7 @@ export default function Header() {
               className="btn-primary text-sm px-5 py-3 whitespace-nowrap"
             >
               <span className="xl:hidden">Get Your Audit</span>
-              <span className="hidden xl:inline">Get Your OBG360 Audit</span>
+              <span className="hidden xl:inline">Get My Free OBG360™ Audit</span>
             </Link>
           </div>
 

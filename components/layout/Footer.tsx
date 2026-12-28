@@ -143,7 +143,7 @@ export default function Footer() {
 
             <div className="mt-6">
               <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary text-sm px-5 py-3">
-                Get Your Free Audit
+                Get My Free OBG360™ Audit
               </Link>
             </div>
           </div>

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: '%s | Online Brand Growth',
   },
   description:
-    'Online Brand Growth is a founder-led fractional Amazon operator for brands and manufacturers. We run your Amazon channel for a fee, or buy your product and sell it through our sister company, Stoic Brands. Start with a free Amazon audit.',
+    'Online Brand Growth is a founder-led fractional Amazon operator for brands and manufacturers. We run your Amazon channel for a fee, or buy your product and sell it through our sister company, Stoic Brands. Start with a free OBG360™ Amazon Channel Audit.',
   keywords: [
     'fractional Amazon operator',
     'Amazon brand management',
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     siteName: 'Online Brand Growth',
     title: 'Online Brand Growth | Your Fractional Amazon Operator',
     description:
-      'Founder-led fractional Amazon operator. We run your Amazon channel, or buy your product and sell it through Stoic Brands. Start with a free Amazon audit.',
+      'Founder-led fractional Amazon operator. We run your Amazon channel, or buy your product and sell it through Stoic Brands. Start with a free OBG360™ Amazon Channel Audit.',
     images: [
       {
         url: '/og-image.jpg',

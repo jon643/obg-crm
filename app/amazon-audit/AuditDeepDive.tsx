@@ -3,7 +3,7 @@ import SectionLabel from '@/components/ui/SectionLabel'
 import { Paper, MiniTable, Blurred as B, Redacted, DeepDiveRow } from '@/components/landing/Blocks'
 
 /**
- * The centerpiece of the landing page: every section of the OBG360 audit,
+ * The centerpiece of the landing page: every section of the OBG360™ Amazon Channel Audit,
  * what it answers, and a page from a real audit. Findings and percentages are
  * real; the brand, its products, search terms and dollar figures are hidden.
  */
@@ -20,7 +20,7 @@ export default function AuditDeepDive() {
     <section className="section-lg bg-obg-blue-darker" id="the-audit">
       <div className="container-obg px-6 md:px-8 lg:px-12">
         <div className="text-center max-w-3xl mx-auto mb-10">
-          <SectionLabel>Inside Your OBG360 Audit</SectionLabel>
+          <SectionLabel>Inside Your OBG360™ Amazon Channel Audit</SectionLabel>
           <h2 className="text-white text-3xl md:text-5xl mb-5">
             Ten Sections. Every One Ends in Something You Can Act On.
           </h2>
@@ -333,7 +333,7 @@ export default function AuditDeepDive() {
             want us to run the plan, that conversation happens after you have seen the work.
           </p>
           <a href="#get-audit" className="btn-primary text-lg px-9 py-4">
-            Get My Free OBG360 Audit <ArrowRight size={18} />
+            Get My Free OBG360™ Audit <ArrowRight size={18} />
           </a>
         </div>
       </div>

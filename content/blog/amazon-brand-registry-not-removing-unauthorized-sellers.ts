@@ -94,7 +94,7 @@ const post: BlogPost = {
 <h3>Can I lose Brand Registry access for reporting too many sellers?</h3>
 <p>Volume is not the issue. Accuracy is. Amazon can limit or remove reporting privileges for brands that submit inaccurate or unfounded infringement reports, so each report should match a real violation with evidence attached.</p>
 <h2>See What Is Feeding the Problem in Your Account</h2>
-<p>Rejected reports are usually one symptom of a wider gap between how a brand sells to its channel and how it runs its own Amazon presence. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. We offer a free <a href="https://www.onlinebrandgrowth.com/amazon-audit">OBG360 audit</a> of your Seller Central account, followed by a free strategy call to review what we found, including who is on your listings, which of them Amazon will act on, and what to do about the rest.</p>
+<p>Rejected reports are usually one symptom of a wider gap between how a brand sells to its channel and how it runs its own Amazon presence. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. We offer a free <a href="https://www.onlinebrandgrowth.com/amazon-audit">OBG360™ Amazon Channel Audit</a> of your Seller Central account, followed by a free strategy call to review what we found, including who is on your listings, which of them Amazon will act on, and what to do about the rest.</p>
 `,
 }
 

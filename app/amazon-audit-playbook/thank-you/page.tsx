@@ -23,12 +23,12 @@ const PDF_URL = '/downloads/obg360-amazon-audit-diy-playbook.pdf'
 export const metadata: Metadata = {
   title: 'Your Audit Playbook is Ready - Download Inside | OBG',
   description:
-    'Download the OBG360 Amazon Audit DIY Playbook and get four rules for running your first audit this week.',
+    'Download the OBG360™ Amazon Channel Audit DIY Playbook and get four rules for running your first audit this week.',
   alternates: { canonical: PAGE_URL },
   // Post-conversion page - keep out of organic search.
   robots: { index: false, follow: true },
   openGraph: {
-    title: 'Your OBG360 Audit Playbook is Ready',
+    title: 'Your OBG360™ Amazon Channel Audit Playbook is Ready',
     description:
       'Download the DIY Audit Playbook and four rules for running your first audit.',
     url: PAGE_URL,
@@ -69,7 +69,7 @@ export default function AuditThankYouPage() {
         items={[
           { name: 'Home', url: 'https://www.onlinebrandgrowth.com' },
           {
-            name: 'The OBG360 Amazon Audit - DIY Playbook',
+            name: 'The OBG360™ Amazon Channel Audit - DIY Playbook',
             url: 'https://www.onlinebrandgrowth.com/amazon-audit-playbook',
           },
           { name: 'Thank You', url: PAGE_URL },
@@ -105,7 +105,7 @@ export default function AuditThankYouPage() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
                 <a
                   href={PDF_URL}
-                  download="OBG360-Amazon-Audit-DIY-Playbook.pdf"
+                  download="OBG360-Amazon-Channel-Audit-DIY-Playbook.pdf"
                   className="btn-primary text-lg px-9 py-4"
                 >
                   <Download size={20} />
@@ -184,7 +184,7 @@ export default function AuditThankYouPage() {
                   We&apos;ll run the whole audit - and hand you the plan.
                 </h2>
                 <p className="text-obg-gray leading-relaxed mb-3 max-w-2xl mx-auto">
-                  A proper pass is a full day of work. The OBG360 Amazon Audit is
+                  A proper pass is a full day of work. The OBG360™ Amazon Channel Audit is
                   the same ten sections, run on your data by Jon and Dan, and
                   delivered as a finished document with every recommendation
                   ranked by monthly profit. It is free, and it is yours to keep.
@@ -201,7 +201,7 @@ export default function AuditThankYouPage() {
                     className="btn-primary text-base px-8 py-4"
                   >
                     <Calendar size={18} />
-                    Get Your Free OBG360 Audit
+                    Get My Free OBG360™ Audit
                   </Link>
                   <span className="text-obg-gray text-xs">
                     Free · No obligation · Yours to keep

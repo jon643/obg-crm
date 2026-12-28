@@ -107,7 +107,7 @@ const post: BlogPost = {
 <h3>Does the first sale doctrine protect products imported from another country?</h3>
 <p>For copyright, the Supreme Court has held that it covers copies lawfully made abroad. For trademarks, a foreign version that differs in formula, labeling or warranty can still be materially different, so brands often have a claim against gray market imports.</p>
 <h2>See Which Resellers You Can Remove</h2>
-<p>The first sale doctrine decides which of the sellers on your listings you can remove and which you have to cut off at the source, and sorting one group from the other starts with data from your own account. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. Our free OBG360 audit of your Seller Central account shows who is winning the Featured Offer on each ASIN, how much of your revenue is going to other sellers, and where your enforcement position is weak, followed by a free strategy call. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>The first sale doctrine decides which of the sellers on your listings you can remove and which you have to cut off at the source, and sorting one group from the other starts with data from your own account. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. Our free OBG360™ Amazon Channel Audit of your Seller Central account shows who is winning the Featured Offer on each ASIN, how much of your revenue is going to other sellers, and where your enforcement position is weak, followed by a free strategy call. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

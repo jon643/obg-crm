@@ -148,7 +148,7 @@ const post: BlogPost = {
 <h3>What happens if Amazon finds a non-compliant insert in my product?</h3>
 <p>Amazon can remove all reviews on the product, block future reviews, delist the product, and permanently withdraw selling privileges while withholding funds. Amazon also tells sellers to remove affected FBA inventory immediately.</p>
 <h2>Have Someone Who Knows the Policy Open the Box</h2>
-<p>Amazon product inserts are a small line item with an outsized downside, and they are rarely on anyone's review list. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account looks at account health, policy exposure, listings, advertising, inventory and profitability, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>Amazon product inserts are a small line item with an outsized downside, and they are rarely on anyone's review list. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account looks at account health, policy exposure, listings, advertising, inventory and profitability, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

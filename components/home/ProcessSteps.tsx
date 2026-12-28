@@ -16,7 +16,7 @@ const steps = [
     icon: Search,
     title: 'Complimentary Amazon Audit & Strategy Call',
     description:
-      'For Seller Central accounts, a full OBG360 account audit. For Stoic Brands applicants, an Amazon Opportunity Analysis showing what your products can sell for and what that is worth to you. We walk you through the findings either way.',
+      'For Seller Central accounts, a full OBG360™ Amazon Channel Audit. For Stoic Brands applicants, an Amazon Opportunity Analysis showing what your products can sell for and what that is worth to you. We walk you through the findings either way.',
   },
   {
     step: '03',
@@ -79,7 +79,7 @@ export default function ProcessSteps() {
         <AnimatedSection delay={500}>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-12">
             <Link href="/fractional-amazon-operator" className="btn-primary text-base px-8 py-4">
-              Get Your OBG360 Audit
+              Get My Free OBG360™ Audit
             </Link>
             <Link href="/exclusive-distribution" className="btn-primary text-base px-8 py-4">
               Apply to Work With Us

@@ -155,7 +155,7 @@ const post: BlogPost = {
 <h3>Does MCF use the same inventory as FBA?</h3>
 <p>Yes. MCF and FBA draw from a single pool of fulfillable units, so off-Amazon orders reduce the stock available to your Amazon listings. Set a minimum level of Amazon cover for each SKU before you open MCF to a new channel.</p>
 <h2>Find Out What MCF Would Do to Your Amazon Account</h2>
-<p>MCF is easy to switch on and easy to get wrong, because the cost shows up later as a stockout, a lost Featured Offer or a storage bill on inventory that never sold. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews inventory cover, capacity, storage exposure and fees alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>MCF is easy to switch on and easy to get wrong, because the cost shows up later as a stockout, a lost Featured Offer or a storage bill on inventory that never sold. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews inventory cover, capacity, storage exposure and fees alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

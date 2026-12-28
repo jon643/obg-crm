@@ -109,7 +109,7 @@ const post: BlogPost = {
 <h3>How often does Amazon require supplement testing?</h3>
 <p>Amazon's guidance describes verification as annual. Plan for a yearly TIC review, and renew the facility's cGMP certificate before it expires, since an expired certificate does not count.</p>
 <h2>Get Your Supplement Catalog Checked Before Amazon Does It</h2>
-<p>Amazon's dietary supplement requirements are manageable when the certificates, test reports and listing copy are in order before a request lands, and expensive when they are not. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews open compliance requests, listing claims and account health alongside advertising, inventory and profitability, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>Amazon's dietary supplement requirements are manageable when the certificates, test reports and listing copy are in order before a request lands, and expensive when they are not. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews open compliance requests, listing claims and account health alongside advertising, inventory and profitability, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

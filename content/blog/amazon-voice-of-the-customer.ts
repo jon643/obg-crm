@@ -145,7 +145,7 @@ const post: BlogPost = {
 <h3>How long does it take for CX Health to improve after a fix?</h3>
 <p>Amazon says changes can take several weeks to appear, depending on order volume. Fast-selling products recover sooner because new orders without complaints accumulate faster.</p>
 <h2>Get a Second Set of Eyes on Your Customer Feedback</h2>
-<p>Amazon Voice of the Customer tells you what buyers are complaining about. Deciding which complaints are costing real money, and who has to fix them, is operating work. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews CX Health, return rates and reviews alongside your listings, advertising, inventory and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>Amazon Voice of the Customer tells you what buyers are complaining about. Deciding which complaints are costing real money, and who has to fix them, is operating work. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews CX Health, return rates and reviews alongside your listings, advertising, inventory and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

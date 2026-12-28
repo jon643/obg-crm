@@ -13,12 +13,12 @@ import { Mail, CheckCircle2, Quote, Check } from 'lucide-react'
 const PAGE_URL = 'https://www.onlinebrandgrowth.com/amazon-audit-playbook'
 
 export const metadata: Metadata = {
-  title: 'Free DIY Playbook: The OBG360 Amazon Audit (Updated Nov 2026) | OBG',
+  title: 'Free DIY Playbook: The OBG360™ Amazon Channel Audit (Updated Nov 2026) | OBG',
   description:
     'The exact ten-section Amazon audit Online Brand Growth runs on every brand, written so you can run it on your own account. Break-even ACOS by product, the search term rules, the 75-character title format, 2027 fees and a 90-day plan. Free, 29 pages.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'The OBG360 Amazon Audit - DIY Playbook (Free, Updated Nov 2026)',
+    title: 'The OBG360™ Amazon Channel Audit - DIY Playbook (Free, Updated Nov 2026)',
     description:
       'Run the exact ten-section Amazon audit we run for brands, on your own account. Updated for the 2026 rule changes and the 2027 fees.',
     url: PAGE_URL,
@@ -91,7 +91,7 @@ const testimonials = [
 const faqs = [
   {
     q: 'Is this really the audit you run for brands?',
-    a: 'Yes. It follows the same ten sections, in the same order, as the OBG360 Audit we deliver. The thresholds for cutting, keeping and scaling ad spend are the ones our own team works from. The only thing missing is your data.',
+    a: 'Yes. It follows the same ten sections, in the same order, as the OBG360™ Amazon Channel Audit we deliver. The thresholds for cutting, keeping and scaling ad spend are the ones our own team works from. The only thing missing is your data.',
   },
   {
     q: 'Who is it for?',
@@ -118,7 +118,7 @@ export default function AmazonAuditPlaybookPage() {
       <BreadcrumbSchema
         items={[
           { name: 'Home', url: 'https://www.onlinebrandgrowth.com' },
-          { name: 'The OBG360 Amazon Audit - DIY Playbook', url: PAGE_URL },
+          { name: 'The OBG360™ Amazon Channel Audit - DIY Playbook', url: PAGE_URL },
         ]}
       />
       <LandingHeader ctaLabel="Get the Playbook" ctaHref="#get-the-playbook" />

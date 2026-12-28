@@ -43,7 +43,7 @@ export const STEPS: [title: string, body: string, tag?: string][] = [
     'You tell Jon and Dan what is bugging you most about Amazon. We confirm you qualify and you grant view-only access.',
   ],
   [
-    `Your Profit Audit in ${AUDIT_TIME}`,
+    `Your OBG360™ Amazon Channel Audit in ${AUDIT_TIME}`,
     'All 10 sections, from your own reports, with fixes ranked by what each is worth. A $2,500 audit.',
     'Free',
   ],
@@ -223,11 +223,11 @@ export const THEMES: Record<ThemeKey, Theme> = {
     path: '/lp/head-of-amazon',
     eyebrow: 'Fractional Head of Amazon',
     metaTitle: 'Your Fractional Head of Amazon',
-    metaDescription: `2 senior Amazon operators and the specialists behind them, for less than 1 experienced hire. Start with a 25-minute call and a free audit. ${TERMS.hoa.meta}`,
+    metaDescription: `2 senior Amazon operators and the specialists behind them, for less than 1 experienced hire. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.hoa.meta}`,
     headline: 'Amazon is a 4-person job. Get the whole team for less than 1 experienced hire.',
     sub: 'A junior Amazon manager costs about $80K a year. An experienced one costs $100K+, and still cannot cover ads and creative, catalog, logistics and strategy alone. OBG gives you 2 senior operators and the specialists behind them.',
     offer: [
-      'It starts with a 25-minute call and your free Profit Audit.',
+      'It starts with a 25-minute call and your free OBG360™ Amazon Channel Audit.',
       'See what that team finds in your account first: 10 sections from your own data, with every fix ranked by what it is worth. Specific enough to run without us.',
     ],
     auditTitle: 'See the work before you hire anyone',
@@ -257,11 +257,11 @@ export const THEMES: Record<ThemeKey, Theme> = {
     path: '/lp/90-day-install',
     eyebrow: 'The 90-Day Install',
     metaTitle: 'The 90-Day Install',
-    metaDescription: `We fix your Amazon channel, train your team and install the AI systems we run it with, in 90 days. Start with a 25-minute call and a free audit. ${TERMS.install.meta}`,
+    metaDescription: `We fix your Amazon channel, train your team and install the AI systems we run it with, in 90 days. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.install.meta}`,
     headline: 'We fix your Amazon channel, train your team, and install the AI systems we run it with. In 90 days.',
     sub: `Our operators do the fixes inside your account. Then we train your team on our SOPs and hand over the Claude skills we use every week. It is a 90-day engagement, and everything we build stays with you.`,
     offer: [
-      'It starts with a 25-minute call and your free Profit Audit.',
+      'It starts with a 25-minute call and your free OBG360™ Amazon Channel Audit.',
       'You get 10 sections from your own data and the 90-day plan itself, with every fix ranked by what it is worth. Yours to keep, whatever you decide.',
     ],
     auditTitle: 'Your 90-day plan comes out of this audit',
@@ -276,7 +276,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     faq: [
       [
         'What do we get before we commit to anything?',
-        'The full Profit Audit: 10 sections on your account, profit by product, and the fixes ranked by what each is worth per month. It is a $2,500 audit, free for brands that qualify, and you keep it.',
+        'The full OBG360™ Amazon Channel Audit: 10 sections on your account, profit by product, and the fixes ranked by what each is worth per month. It is a $2,500 audit, free for brands that qualify, and you keep it.',
       ],
       [
         'Does AI run our account?',
@@ -300,11 +300,11 @@ export const THEMES: Record<ThemeKey, Theme> = {
     path: '/lp/profit-audit',
     eyebrow: 'Your Fractional Amazon Operator',
     metaTitle: 'Find and Fix Your Amazon Profit Leaks',
-    metaDescription: `Our operators find what is costing you profit on Amazon, then fix it in your account. Start with a 25-minute call and a free audit. ${TERMS.audit.meta}`,
+    metaDescription: `Our operators find what is costing you profit on Amazon, then fix it in your account. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.audit.meta}`,
     headline: 'This brand sold $835K on Amazon and kept 9%. We find where your profit goes, then we fix it.',
     sub: 'Amazon fees, product cost and ads took most of the rest, and 3 best sellers were losing money. Our senior operators and specialists find the same kind of leaks in your account, fix them, and run the channel for profit.',
     offer: [
-      'It starts with a 25-minute call and your free Profit Audit.',
+      'It starts with a 25-minute call and your free OBG360™ Amazon Channel Audit.',
       'You see what each product really earns and what every fix is worth. Then you decide: run the plan with your own team, or have us run it.',
     ],
     auditTitle: 'Step 1 is your free audit. It shows us both what to fix first.',

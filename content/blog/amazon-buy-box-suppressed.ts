@@ -100,7 +100,7 @@ const post: BlogPost = {
 <h3>Can my own website's sale price cause Buy Box suppression on Amazon?</h3>
 <p>Yes. Amazon compares your offer with prices at other retailers outside Amazon, and a lower public price on your own store can become the competitive external price for that product.</p>
 <h2>Find Out Which ASINs Are Exposed</h2>
-<p>Suppression is easy to miss in a large catalog, because total sales can look normal while three or four of your best ASINs sit without a Featured Offer. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. Our free OBG360 audit of your Seller Central account shows which listings are losing the Featured Offer, what is causing it and what each one is costing you. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>Suppression is easy to miss in a large catalog, because total sales can look normal while three or four of your best ASINs sit without a Featured Offer. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. Our free OBG360™ Amazon Channel Audit of your Seller Central account shows which listings are losing the Featured Offer, what is causing it and what each one is costing you. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

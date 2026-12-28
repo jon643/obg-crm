@@ -96,7 +96,7 @@ const post: BlogPost = {
 <h3>Will Amazon keep sending purchase orders after I mark an item unavailable?</h3>
 <p>It can. Marking an item Permanently Unavailable in Vendor Central reduces purchase orders but does not guarantee they stop, so keep rejecting any that arrive for that item.</p>
 <h2>Find Out Who Is Really Supplying Your Listings</h2>
-<p>If you want to stop Amazon from selling your products, the work starts with knowing exactly which offers are on your ASINs and where each seller's inventory comes from. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. Our free OBG360 audit of your Seller Central account shows who holds the Featured Offer on each listing, how often, and what it is costing you, followed by a free strategy call to plan the changeover. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>If you want to stop Amazon from selling your products, the work starts with knowing exactly which offers are on your ASINs and where each seller's inventory comes from. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. Our free OBG360™ Amazon Channel Audit of your Seller Central account shows who holds the Featured Offer on each listing, how often, and what it is costing you, followed by a free strategy call to plan the changeover. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

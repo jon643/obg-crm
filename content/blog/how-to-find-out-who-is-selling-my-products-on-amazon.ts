@@ -127,7 +127,7 @@ const post: BlogPost = {
 <h3>Is it illegal for someone to resell my products on Amazon without permission?</h3>
 <p>Usually not by itself. In the US, a person who lawfully buys genuine goods can generally resell them, and Amazon does not enforce private distribution agreements. Your options come from contracts with your own dealers and from intellectual property claims when the goods are counterfeit or materially different. Speak with counsel about your specific situation.</p>
 <h2>Find Out What Else Is Happening in Your Account</h2>
-<p>Unknown sellers are rarely the only leak. The same accounts that lose Featured Offer share to resellers tend to have pricing and catalog issues feeding the problem. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, and we offer a free <a href="https://www.onlinebrandgrowth.com/amazon-audit">OBG360 audit</a> of your Seller Central account, followed by a free strategy call to walk through what we found, including who is on your listings and what it is costing you.</p>
+<p>Unknown sellers are rarely the only leak. The same accounts that lose Featured Offer share to resellers tend to have pricing and catalog issues feeding the problem. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, and we offer a free <a href="https://www.onlinebrandgrowth.com/amazon-audit">OBG360™ Amazon Channel Audit</a> of your Seller Central account, followed by a free strategy call to walk through what we found, including who is on your listings and what it is costing you.</p>
 `,
 }
 

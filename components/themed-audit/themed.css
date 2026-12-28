@@ -183,3 +183,11 @@
 /* The site's global styles turn paragraphs pale and strip bullets. */
 .tl .paper p { color:#334155; }
 .tl .atext ul { list-style:disc; }
+
+/* Short introduction above the proof numbers. */
+.tl .why { background:#0b0e1f;border-top:1px solid #2c334e;padding:26px 0 8px;text-align:center; }
+.tl .why p { max-width:760px;margin:0 auto;color:#b7bfd9;font-size:16px;line-height:1.55; }
+.tl .why b { color:#fff; }
+.tl .why + .statbar { border-top:0; }
+/* The full button wording has to fit beside the logo on small phones. */
+@media (max-width: 430px) { .tl .btn.sm { font-size:14px;padding:0 14px; } }

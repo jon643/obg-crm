@@ -302,7 +302,7 @@ export default function AuditSections({ title, cta }: { title: string; cta: Reac
     <section className="sec aud" id="the-audit">
       <div className="s-wrap">
         <div data-rv>
-          <div className="lbl">Inside your free Profit Audit</div>
+          <div className="lbl">Inside your free OBG360™ Amazon Channel Audit</div>
           <h2>{title}</h2>
           <p className="lead">
             It is a working document about your account, with the numbers behind every recommendation. Below is each

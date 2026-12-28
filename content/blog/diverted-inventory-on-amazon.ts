@@ -112,7 +112,7 @@ const post: BlogPost = {
 <h3>Will Amazon remove a seller of diverted goods if I report them through Brand Registry?</h3>
 <p>Only if the offer breaks a rule Amazon enforces, such as selling a materially different product as new or misusing the listing. A report based only on the seller being unauthorized is typically declined.</p>
 <h2>Find Out Where Your Account Is Exposed</h2>
-<p>Diversion shows up first in the numbers: Featured Offer share, offer counts and pricing gaps on your top ASINs. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. We offer a free <a href="https://www.onlinebrandgrowth.com/amazon-audit">OBG360 audit</a> of your Seller Central account, followed by a free strategy call to go through what we found, including which listings are losing sales to other sellers and what the pattern says about where the product is coming from.</p>
+<p>Diversion shows up first in the numbers: Featured Offer share, offer counts and pricing gaps on your top ASINs. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC. We offer a free <a href="https://www.onlinebrandgrowth.com/amazon-audit">OBG360™ Amazon Channel Audit</a> of your Seller Central account, followed by a free strategy call to go through what we found, including which listings are losing sales to other sellers and what the pattern says about where the product is coming from.</p>
 `,
 }
 

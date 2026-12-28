@@ -96,7 +96,7 @@ const post: BlogPost = {
 <h3>What happens if I pick Amazon-optimized splits and send everything to one warehouse?</h3>
 <p>Amazon can charge an inbound defect fee for shipments that are misrouted or for parts of a shipment plan that are deleted or never sent. You should only choose a split you can deliver in full.</p>
 <h2>Find Out What Inbound Is Costing You</h2>
-<p>The Amazon inbound placement service fee is one of several charges that sit outside the fulfillment fee and quietly reduce margin, and most brands have never totaled it by SKU. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews your fees and inbound setup alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>The Amazon inbound placement service fee is one of several charges that sit outside the fulfillment fee and quietly reduce margin, and most brands have never totaled it by SKU. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews your fees and inbound setup alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

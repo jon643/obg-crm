@@ -51,7 +51,7 @@ function Tick() {
 function AuditButton({ small = false }: { small?: boolean }) {
   return (
     <a className={small ? 'btn sm' : 'btn'} href="#apply">
-      Get My Free Audit
+      Get My Free OBG360™ Audit
     </a>
   )
 }
@@ -114,7 +114,7 @@ function CheckList({ items }: { items: [string, string][] }) {
 function Exhibit() {
   return (
     <div className="paper">
-      <div className="k">The Profit Audit, real example</div>
+      <div className="k">The OBG360™ Amazon Channel Audit, real example</div>
       <h3>A healthy, well-converting brand that keeps almost none of what it sells</h3>
       <p>
         Prepared for <span className="red" aria-label="brand name hidden" /> by Jon Klein and Dan Balda
@@ -447,14 +447,14 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
             <div className="hi">
               <div className="ic" id="apply">
                 <div className="ic-h">
-                  <b>Get your free Profit Audit</b>
+                  <b>Get your free OBG360™ Amazon Channel Audit</b>
                   <span>
                     A $2,500 audit, free for brands that qualify. Pick a time for a 25-minute intro call and we take it
                     from there.
                   </span>
                 </div>
                 <div className="ic-w">
-                  <IClosedInline title="Get your free Profit Audit" height={640} />
+                  <IClosedInline title="Get your free OBG360™ Amazon Channel Audit" height={640} />
                 </div>
                 <p className="ic-f">{CAPACITY}</p>
               </div>
@@ -474,6 +474,16 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
             </div>
           </div>
         </section>
+
+        <div className="why">
+          <div className="s-wrap">
+            <div className="lbl">Why listen to us</div>
+            <p>
+              <b>Online Brand Growth is a founder-led fractional Amazon operator.</b> Jon Klein and Dan Balda lead the
+              strategy on every account. We also own and run 3 Amazon businesses, with our own money on the line.
+            </p>
+          </div>
+        </div>
 
         <div className="statbar">
           <div className="s-wrap">
@@ -550,7 +560,7 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
       </footer>
 
       <div className="stick">
-        <span>$2,500 Profit Audit, free if you qualify</span>
+        <span>$2,500 audit, free if you qualify</span>
         <AuditButton small />
       </div>
     </div>

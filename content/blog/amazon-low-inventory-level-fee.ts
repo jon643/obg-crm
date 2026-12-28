@@ -141,7 +141,7 @@ const post: BlogPost = {
 <h3>How is days of supply calculated for the low-inventory-level fee in 2027?</h3>
 <p>From February 1, 2027, Amazon divides the units on hand at a weekly check by average daily units shipped in the previous 28 days, then by average daily units shipped in the following 28 days. The fee applies only when both results are below 28 days.</p>
 <h2>See What Thin Inventory Is Costing You</h2>
-<p>The Amazon low-inventory-level fee is easy to miss because it posts a month late and sits among dozens of other fee lines, and most brands have never totaled it by SKU. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews inventory cover, fees and replenishment alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>The Amazon low-inventory-level fee is easy to miss because it posts a month late and sits among dozens of other fee lines, and most brands have never totaled it by SKU. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews inventory cover, fees and replenishment alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

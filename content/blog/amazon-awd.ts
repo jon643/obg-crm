@@ -163,7 +163,7 @@ const post: BlogPost = {
 <h3>Can I move inventory from FBA back to AWD?</h3>
 <p>No. Amazon does not allow transfers from FBA to AWD, so excess units already in a fulfillment center have to be sold, removed or liquidated.</p>
 <h2>Find Out Whether AWD Fits Your Account</h2>
-<p>Amazon AWD pays for itself on some SKUs and adds cost on others, and the answer sits in your own storage, placement and capacity numbers. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews inventory flow, storage and inbound fees alongside listings, advertising and account health, followed by a free strategy call to go through the findings. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>Amazon AWD pays for itself on some SKUs and adds cost on others, and the answer sits in your own storage, placement and capacity numbers. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews inventory flow, storage and inbound fees alongside listings, advertising and account health, followed by a free strategy call to go through the findings. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 

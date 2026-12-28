@@ -62,7 +62,7 @@ const steps = [
     body: 'You add OBG as a user through Amazon\'s own permissions screen. It takes about ten minutes, we send a click-by-click guide, and you never share a password. We can look. We cannot change anything.',
   },
   {
-    title: 'We run the OBG360 audit',
+    title: 'We run the OBG360™ Amazon Channel Audit',
     body: 'The co-founders pull your sales, search, advertising, inventory, returns and account health data and build the full audit. Every number is checked against your own reports. You have it in one to two weeks.',
     tag: 'Free',
   },
@@ -105,7 +105,7 @@ const faqs = [
 ]
 
 /**
- * The OBG360 audit page. Rendered twice:
+ * The OBG360™ Amazon Channel Audit page. Rendered twice:
  *  - variant="site": /fractional-amazon-operator, the normal indexable site page with the full menu
  *  - variant="landing": /amazon-audit, the stripped ad landing page (noindex)
  */
@@ -114,7 +114,7 @@ export default function AuditContent({ variant }: { variant: 'site' | 'landing' 
   return (
     <>
       <MetaPixel />
-      {site ? <Header /> : <LandingHeader ctaLabel="Get My Free Audit" ctaHref="#get-audit" />}
+      {site ? <Header /> : <LandingHeader ctaLabel="Get My Free OBG360™ Audit" ctaHref="#get-audit" />}
       <main>
         {/* HERO */}
         <section className="relative overflow-hidden bg-gradient-hero pt-36 pb-20">
@@ -128,13 +128,13 @@ export default function AuditContent({ variant }: { variant: 'site' | 'landing' 
                 Amazon Profit. Then You Decide Who Does It.
               </h1>
               <p className="text-obg-gray text-lg leading-relaxed mb-8">
-                A free OBG360 audit of your Seller Central account, built by the founders of your future
+                A free OBG360™ Amazon Channel Audit of your Seller Central account, built by the founders of your future
                 fractional Amazon operator. You get a prioritized list of recommendations from your own
                 data, specific enough for your team to implement without us.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mb-10">
                 <a href="#get-audit" className="btn-primary text-lg px-9 py-4">
-                  Get My Free OBG360 Audit <ArrowRight size={18} />
+                  Get My Free OBG360™ Audit <ArrowRight size={18} />
                 </a>
                 <a href="#the-audit" className="btn-secondary text-lg px-9 py-4">
                   See a Real Audit
@@ -145,7 +145,7 @@ export default function AuditContent({ variant }: { variant: 'site' | 'landing' 
 
             <div className="relative">
               <Paper
-                kicker="OBG360 Amazon Audit · Confidential"
+                kicker="OBG360™ Amazon Channel Audit · Confidential"
                 title="Where the profit goes, where the demand is, and what to fix first"
                 footer="Real audit, October 2026. Brand and product names redacted. 24 pages."
               >
@@ -308,7 +308,7 @@ export default function AuditContent({ variant }: { variant: 'site' | 'landing' 
           <div className="container-obg px-6 md:px-8 lg:px-12">
             <div className="max-w-5xl mx-auto card-dark p-0 overflow-hidden grid grid-cols-1 lg:grid-cols-5">
               <div className="lg:col-span-2 p-8 lg:p-10 bg-gradient-to-br from-obg-orange/10 to-transparent border-b lg:border-b-0 lg:border-r border-obg-blue-light/20">
-                <SectionLabel>Free OBG360 Audit</SectionLabel>
+                <SectionLabel>Free OBG360™ Amazon Channel Audit</SectionLabel>
                 <h2 className="text-white text-3xl mb-4">Get Your Audit Started</h2>
                 <p className="text-obg-gray leading-relaxed mb-6">
                   Tell us a little about your brand, then pick a time for a 25-minute intro call with Jon

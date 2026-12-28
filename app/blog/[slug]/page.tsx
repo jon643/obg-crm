@@ -232,7 +232,7 @@ export default async function BlogPostPage({
                     rel="noopener noreferrer"
                     className="btn-primary text-sm px-5 py-2.5 w-full text-center block"
                   >
-                    Get Your Free Audit
+                    Get My Free OBG360™ Audit
                   </Link>
                 </div>
 
@@ -287,7 +287,7 @@ export default async function BlogPostPage({
               rel="noopener noreferrer"
               className="btn-primary text-lg px-9 py-4 inline-block"
             >
-              Get Your OBG360 Audit
+              Get My Free OBG360™ Audit
             </Link>
           </div>
         </section>

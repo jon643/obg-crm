@@ -199,7 +199,7 @@ const post: BlogPost = {
 <h3>How do I avoid aged inventory fees on Amazon?</h3>
 <p>Keep each shipment small enough to sell within 180 days of receipt, review the inventory age columns on the FBA Inventory page every month, and act on anything approaching day 181. For stock that will not sell in time, discount it, create a removal order or liquidate it before the next charge.</p>
 <h2>See What Aged Inventory Is Costing You</h2>
-<p>The Amazon aged inventory surcharge is about to disappear from your fee reports, and the cost behind it is about to get harder to spot inside a single storage line. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360 audit of your Seller Central account reviews inventory age, storage fees and replenishment alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
+<p>The Amazon aged inventory surcharge is about to disappear from your fee reports, and the cost behind it is about to get harder to spot inside a single storage line. Online Brand Growth is a founder-led fractional Amazon operator based in Charlotte, NC, co-founded by Jon Klein and Dan Balda. Our free OBG360™ Amazon Channel Audit of your Seller Central account reviews inventory age, storage fees and replenishment alongside your listings, advertising and account health, followed by a free strategy call to go through what we found. <a href="https://app.iclosed.io/e/obg/audit-discovery-call">Book a free discovery call</a> to get the audit started.</p>
 `,
 }
 
