@@ -7,7 +7,7 @@ import { useEffect } from 'react'
  * - sections marked data-rv fade up once as they enter the viewport
  * - numbers marked data-count count up once
  * - a thin progress bar tracks scroll depth
- * - on phones, a sticky Apply bar shows while the application is off screen
+ * - on phones, a sticky audit button shows while the booking card is off screen
  * Hidden states are applied only after this runs, so the page reads fully
  * without JavaScript. Everything is skipped under prefers-reduced-motion.
  */
@@ -17,7 +17,7 @@ export default function ScrollFx() {
     if (!root) return
     const cleanups: (() => void)[] = []
 
-    // Sticky Apply bar: visible whenever the application card is out of view.
+    // Sticky audit button: visible whenever the booking card is out of view.
     const stick = root.querySelector<HTMLElement>('.stick')
     const apply = root.querySelector<HTMLElement>('#apply')
     if (stick && apply) {
