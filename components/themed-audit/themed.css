@@ -173,3 +173,9 @@
   .tl .atext h3 { font-size:28px; }
   .tl .aend h3 { font-size:30px; }
 }
+
+/* The booking form grows once it loads. Keep the headline pinned to the top beside it. */
+@media (min-width: 760px) {
+  .tl .hgrid { grid-template-rows:auto 1fr;align-content:start; }
+  .tl .hl, .tl .hi { align-self:start; }
+}

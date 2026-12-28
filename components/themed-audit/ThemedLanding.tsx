@@ -353,7 +353,7 @@ function RealAudit({ alt = false }: { alt?: boolean }) {
           <h2>$4,199 a month in profit. $8,700+ after the first fixes.</h2>
           <p className="lead" style={{ marginTop: 8, marginBottom: 20 }}>
             No revenue growth needed. This brand&apos;s 3 best sellers made up 61% of sales, took 90% of ad spend and
-            lost money. The owner could not see it in Seller Central. The audit put it on 1 page and priced every fix.
+            lost money. Seller Central does not show that. The audit did, with what each fix is worth.
           </p>
         </div>
         <Exhibit />
