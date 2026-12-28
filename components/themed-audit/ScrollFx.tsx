@@ -57,7 +57,7 @@ export default function ScrollFx() {
         const target = Number(m[0])
         const start = performance.now()
         const tick = (now: number) => {
-          const t = Math.min(1, (now - start) / 900)
+          const t = Math.min(1, Math.max(0, (now - start) / 900))
           const eased = 1 - Math.pow(1 - t, 3)
           el.textContent = full.replace(m[0], String(Math.round(target * eased)))
           if (t < 1) requestAnimationFrame(tick)
