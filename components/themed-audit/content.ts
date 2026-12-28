@@ -133,26 +133,32 @@ export const PHASES: [title: string, body: string][] = [
 ]
 
 /**
- * The Claude skills handed over in the 90-Day Install, by category. Add a line
- * here and it shows on the page. List only skills OBG really has: there is no
- * week-to-week PPC management skill yet, only launch planning.
+ * The Claude skills handed over in the 90-Day Install: the five areas OBG runs
+ * for brands, in Jon's words, plus the audit. Say what each area takes off the
+ * brand's team. Do not promise exact skills or a number of them.
  */
 export const SKILLS: [title: string, body: string][] = [
   [
     'Listing optimization',
-    "Titles, bullets, descriptions, backend keywords and attributes, written to Amazon's current rules.",
-  ],
-  ['Catalog management', 'New listings, variation families, listing errors, and the upload files Amazon needs.'],
-  ['PPC launch planning', 'Launch keywords, competitor products to target, and the campaign plan for each listing.'],
-  [
-    'Images and A+ Content',
-    'What each image has to say, the A+ layout, and a quality check before anything goes live.',
+    "Takes on the keyword research and the drafting: titles, bullets, descriptions and backend keywords, written to Amazon's current rules.",
   ],
   [
-    'Daily listing checks',
-    'Whether every variation shows correctly on Amazon.com, and whether you lost the Featured Offer.',
+    'Image optimization',
+    'Works out what each product image and A+ section has to say, and checks the full set before it goes live.',
   ],
-  ['Full account audit', 'The same 10-section audit you start with, so your team can run it again.'],
+  [
+    'Catalog management',
+    'Prepares new listings, variations and the upload files Amazon needs, and catches listing errors before they cost you sales.',
+  ],
+  [
+    'Pay per click',
+    'Finds the ad spend that loses money and the search terms that deserve more, and plans campaigns for each launch.',
+  ],
+  [
+    'Logistics and operations',
+    'Works out what to reorder and when, and flags products about to run out or sitting in storage too long.',
+  ],
+  ['Plus the audit itself', 'The same 10-section audit you start with, so your team can run it again.'],
 ]
 
 export const AFTER_90: [title: string, body: string][] = [
@@ -268,7 +274,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     bullets: [
       'Fixed: the profit leaks your audit finds, by our operators',
       'Trained: your team, on the SOPs we run every week',
-      'Installed: our Claude skills for listings, catalog, PPC launches, images, daily checks and audits',
+      'Installed: our Claude skills for listings, images, catalog, pay per click, logistics and operations',
       TERMS.install.bullet,
     ],
     proof: ['pet', 'cocktail', 'defense'],
@@ -280,7 +286,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
       ],
       [
         'Does AI run our account?',
-        'No. OBG operators do the work. The Claude skills run recurring checks faster, and a person reviews every one.',
+        'No. OBG operators do the work. The Claude skills take on the repeat work, and a person reviews every result.',
       ],
       TERMS.install.faq,
       [

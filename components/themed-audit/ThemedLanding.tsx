@@ -328,10 +328,10 @@ function SkillsIncluded() {
   return (
     <Section>
       <div className="lbl">What makes this one different</div>
-      <h2>You get the audit, our team for 90 days, and the Claude skills we work with</h2>
+      <h2>You get the audit, our team for 90 days, and our Claude skills in every area we run</h2>
       <p className="lead">
-        A skill is a set of written instructions that has Claude do a job the way we do it. These are the ones your team
-        keeps. Your people run them and review the results.
+        A skill is our own process for an Amazon job, written down so Claude can do the work the way we do it. They cover
+        the same 5 areas we run for brands every week. Your people run them, review the results and make the decisions.
       </p>
       <Cards cols={3} items={SKILLS} />
       <div className="mid">
@@ -352,8 +352,8 @@ function InstallBody() {
           </div>
           <p className="lead">
             Jon, Dan and our specialists rebuild the campaigns, rewrite the listings and place the inventory orders
-            themselves, in your account. AI has 1 job here: it runs the weekly checks faster, so our people spend their
-            hours on fixes. At handover your team gets both: the SOPs our people follow and the Claude skills that speed
+            themselves, in your account. AI has 1 job here: it takes on the repeat work, so our people spend their hours
+            on fixes. At handover your team gets both: the SOPs our people follow and the Claude skills that speed
             them up.
           </p>
         </div>
