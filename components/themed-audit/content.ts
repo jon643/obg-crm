@@ -223,12 +223,12 @@ export const THEMES: Record<ThemeKey, Theme> = {
     path: '/lp/head-of-amazon',
     eyebrow: 'Fractional Head of Amazon',
     metaTitle: 'Your Fractional Head of Amazon',
-    metaDescription: `2 senior Amazon operators and the specialists behind them, for less than 1 experienced hire. Start with a free audit of your Amazon account. ${TERMS.hoa.meta}`,
+    metaDescription: `2 senior Amazon operators and the specialists behind them, for less than 1 experienced hire. Start with a 25-minute call and a free audit. ${TERMS.hoa.meta}`,
     headline: 'Amazon is a 4-person job. Get the whole team for less than 1 experienced hire.',
     sub: 'A junior Amazon manager costs about $80K a year. An experienced one costs $100K+, and still cannot cover ads and creative, catalog, logistics and strategy alone. OBG gives you 2 senior operators and the specialists behind them.',
     offer: [
-      'See what that team finds in your account first, free.',
-      'You get a full Profit Audit: 10 sections from your own data, with every fix ranked by what it is worth. Specific enough to run without us.',
+      'It starts with a 25-minute call and your free Profit Audit.',
+      'See what that team finds in your account first: 10 sections from your own data, with every fix ranked by what it is worth. Specific enough to run without us.',
     ],
     auditTitle: 'See the work before you hire anyone',
     bullets: [
@@ -257,11 +257,11 @@ export const THEMES: Record<ThemeKey, Theme> = {
     path: '/lp/90-day-install',
     eyebrow: 'The 90-Day Install',
     metaTitle: 'The 90-Day Install',
-    metaDescription: `We fix your Amazon channel, train your team and install the AI systems we run it with, in 90 days. Start with a free audit of your Amazon account. ${TERMS.install.meta}`,
+    metaDescription: `We fix your Amazon channel, train your team and install the AI systems we run it with, in 90 days. Start with a 25-minute call and a free audit. ${TERMS.install.meta}`,
     headline: 'We fix your Amazon channel, train your team, and install the AI systems we run it with. In 90 days.',
     sub: `Our operators do the fixes inside your account. Then we train your team on our SOPs and hand over the Claude skills we use every week. It is a 90-day engagement, and everything we build stays with you.`,
     offer: [
-      'It starts with your free Profit Audit.',
+      'It starts with a 25-minute call and your free Profit Audit.',
       'You get 10 sections from your own data and the 90-day plan itself, with every fix ranked by what it is worth. Yours to keep, whatever you decide.',
     ],
     auditTitle: 'Your 90-day plan comes out of this audit',
@@ -285,7 +285,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
       TERMS.install.faq,
       [
         'Is 90 days enough?',
-        "It is enough to work the audit's plan in order of profit impact. One pet supplement brand saw net profit up 44% in the first 30 days.",
+        "It is enough to work the audit's plan in order of profit impact. Most brands see improvement within 60 to 90 days.",
       ],
       ['Do we need Claude?', 'Yes, for the handover. Your team needs Claude to run the skills after day 90.'],
       [
