@@ -179,3 +179,7 @@
   .tl .hgrid { grid-template-rows:auto 1fr;align-content:start; }
   .tl .hl, .tl .hi { align-self:start; }
 }
+
+/* The site's global styles turn paragraphs pale and strip bullets. */
+.tl .paper p { color:#334155; }
+.tl .atext ul { list-style:disc; }
