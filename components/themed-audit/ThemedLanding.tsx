@@ -163,6 +163,8 @@ function Proof({ keys }: { keys: ProofKey[] }) {
 }
 
 function Versus({ theme }: { theme: ThemeKey }) {
+  // The 90-Day Install is a flat price, not a profit-based fee, so its table has no pay row.
+  const rows = VERSUS.slice(1).filter(([label]) => theme !== 'install' || label !== 'How they are paid')
   return (
     <Section>
       <div className="lbl">Why brands switch</div>
@@ -171,7 +173,7 @@ function Versus({ theme }: { theme: ThemeKey }) {
         rows={[
           VERSUS[0],
           ['Contract', '6 to 12 months, with a notice period', TERMS[theme].versusRow],
-          ...VERSUS.slice(1),
+          ...rows,
         ]}
       />
     </Section>
