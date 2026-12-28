@@ -471,19 +471,17 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
               <a className="see" href="#the-audit">
                 See what is inside a real audit
               </a>
+              <div className="why">
+                <div className="lbl">Why listen to us</div>
+                <p>
+                  <b>Online Brand Growth is a founder-led fractional Amazon operator.</b> Jon Klein and Dan Balda lead
+                  the strategy on every account, with 25+ years of combined Amazon experience and $450M+ in Amazon
+                  revenue managed. We also own and run 3 Amazon businesses, with our own money on the line.
+                </p>
+              </div>
             </div>
           </div>
         </section>
-
-        <div className="why">
-          <div className="s-wrap">
-            <div className="lbl">Why listen to us</div>
-            <p>
-              <b>Online Brand Growth is a founder-led fractional Amazon operator.</b> Jon Klein and Dan Balda lead the
-              strategy on every account. We also own and run 3 Amazon businesses, with our own money on the line.
-            </p>
-          </div>
-        </div>
 
         <div className="statbar">
           <div className="s-wrap">
