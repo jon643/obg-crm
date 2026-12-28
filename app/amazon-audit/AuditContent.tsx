@@ -52,7 +52,7 @@ const sections = [
   ['90-day roadmap', 'What we would fix first, in order of profit impact'],
 ]
 
-const steps = [
+const auditSteps = [
   {
     title: 'Tell us about your brand and pick a time',
     body: 'Fill in the short form below and book an intro call with Jon or Dan. We learn what is bugging you most about Amazon so we know where to look first.',
@@ -71,15 +71,30 @@ const steps = [
     body: 'A working session on what we found and the 90-day roadmap. If it is not a fit, the audit is yours to keep and you can remove our access the same day.',
     tag: 'Free',
   },
-  {
-    title: 'If it is a fit: a 90-day initial engagement',
-    body: 'We take over the channel as your fractional Amazon operator and execute the roadmap from the audit, with twice-weekly reporting, daily Slack access and weekly calls.',
-  },
-  {
-    title: 'After 90 days: month to month',
-    body: 'No long contract. Once the first 90 days are done, we keep the channel only as long as we keep earning it.',
-  },
 ]
+
+// The site page is month to month from the start, like the homepage. The ad
+// landing page keeps its earlier wording until Jon approves changing it.
+const steps = {
+  site: [
+    ...auditSteps,
+    {
+      title: 'If it is a fit: we run the channel, month to month',
+      body: 'We take over the channel as your fractional Amazon operator and execute the roadmap from the audit, with twice-weekly reporting, daily Slack access and weekly calls. No long contract. We keep the channel only as long as we keep earning it.',
+    },
+  ],
+  landing: [
+    ...auditSteps,
+    {
+      title: 'If it is a fit: a 90-day initial engagement',
+      body: 'We take over the channel as your fractional Amazon operator and execute the roadmap from the audit, with twice-weekly reporting, daily Slack access and weekly calls.',
+    },
+    {
+      title: 'After 90 days: month to month',
+      body: 'No long contract. Once the first 90 days are done, we keep the channel only as long as we keep earning it.',
+    },
+  ],
+}
 
 const faqs = [
   {
@@ -220,7 +235,7 @@ export default function AuditContent({ variant }: { variant: 'site' | 'landing' 
                 you have seen the work.
               </p>
             </div>
-            <StepList steps={steps} />
+            <StepList steps={steps[variant]} />
           </div>
         </section>
 

@@ -23,7 +23,7 @@ const steps = [
     icon: Rocket,
     title: 'Choose Your Path',
     description:
-      'A 90-day initial engagement with OBG as your fractional Amazon operator, then month to month. Or an exclusive distribution partnership where Stoic Brands buys your product and we run the channel at no fee.',
+      'Work month to month with OBG as your fractional Amazon operator. Or an exclusive distribution partnership where Stoic Brands buys your product and we run the channel at no fee.',
   },
 ]
 

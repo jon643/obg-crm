@@ -14,7 +14,7 @@ const models = [
     rows: [
       ['Who sells on Amazon', 'You, in your own account'],
       ['How we get paid', 'Monthly fee'],
-      ['Commitment', '90 days, then month to month'],
+      ['Commitment', 'Month to month'],
       ['Best for', 'Brands that want to own the channel and its margin'],
     ],
     cta: 'Get Your OBG360 Audit',

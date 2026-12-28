@@ -85,7 +85,7 @@ const faqSchema = {
       name: 'What is your cancellation policy?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'We start with a 90-day initial engagement, which gives the plan from your audit time to work. After that we go month to month. We believe service providers who lock clients into long contracts do so because they are not confident in their ability to deliver results.',
+        text: 'We work month to month from the start. There is no long-term contract. We believe service providers who lock clients into long contracts do so because they are not confident in their ability to deliver results.',
       },
     },
   ],
