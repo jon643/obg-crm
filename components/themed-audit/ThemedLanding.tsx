@@ -14,6 +14,7 @@ import {
   OWNS,
   PHASES,
   PROOF,
+  SKILLS,
   STATS,
   STEPS,
   TESTIMONIALS,
@@ -307,6 +308,23 @@ function ChannelOwner() {
   )
 }
 
+function SkillsIncluded() {
+  return (
+    <Section>
+      <div className="lbl">What makes this one different</div>
+      <h2>You get the audit, our team for 90 days, and the Claude skills we work with</h2>
+      <p className="lead">
+        A skill is a set of written instructions that has Claude do a job the way we do it. These are the ones your team
+        keeps. Your people run them and review the results.
+      </p>
+      <Cards cols={3} items={SKILLS} />
+      <div className="mid">
+        <AuditButton />
+      </div>
+    </Section>
+  )
+}
+
 function InstallBody() {
   return (
     <>
@@ -462,7 +480,8 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
         </div>
 
         {theme === 'hoa' && <HireMath />}
-        <RealAudit alt={theme === 'hoa'} />
+        {theme === 'install' && <SkillsIncluded />}
+        <RealAudit alt={theme !== 'audit'} />
         <AuditSections title={t.auditTitle} cta={<AuditButton />} />
         <Steps />
         <Security />

@@ -124,6 +124,29 @@ export const PHASES: [title: string, body: string][] = [
   ['Days 61 to 90: install', 'SOPs and Claude skills handed over. Your team runs them with us watching.'],
 ]
 
+/**
+ * The Claude skills handed over in the 90-Day Install, by category. Add a line
+ * here and it shows on the page. List only skills OBG really has: there is no
+ * week-to-week PPC management skill yet, only launch planning.
+ */
+export const SKILLS: [title: string, body: string][] = [
+  [
+    'Listing optimization',
+    "Titles, bullets, descriptions, backend keywords and attributes, written to Amazon's current rules.",
+  ],
+  ['Catalog management', 'New listings, variation families, listing errors, and the upload files Amazon needs.'],
+  ['PPC launch planning', 'Launch keywords, competitor products to target, and the campaign plan for each listing.'],
+  [
+    'Images and A+ Content',
+    'What each image has to say, the A+ layout, and a quality check before anything goes live.',
+  ],
+  [
+    'Daily listing checks',
+    'Whether every variation shows correctly on Amazon.com, and whether you lost the Featured Offer.',
+  ],
+  ['Full account audit', 'The same 10-section audit you start with, so your team can run it again.'],
+]
+
 export const AFTER_90: [title: string, body: string][] = [
   ['We keep running it', 'Same team, month to month.'],
   ['Done-with-you', 'Your team runs it. We review, advise and keep the skills current.'],
@@ -242,7 +265,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     bullets: [
       'Fixed: the profit leaks your audit finds, by our operators',
       'Trained: your team, on the SOPs we run every week',
-      'Installed: the Claude skills behind our weekly checks',
+      'Installed: our Claude skills for listings, catalog, PPC launches, images, daily checks and audits',
       TERMS.install.bullet,
     ],
     proof: ['pet', 'cocktail', 'defense'],
