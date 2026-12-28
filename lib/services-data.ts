@@ -215,7 +215,7 @@ export const servicePages: ServicePage[] = [
     faqs: [
       {
         q: 'How long until we see results?',
-        a: 'With an established Amazon business we can often identify and execute profit improvements within the first 30 days. For a brand new to Amazon, reaching healthy profitability typically takes three to six months.',
+        a: 'Most brands see improvement within 60 to 90 days. For a brand new to Amazon, reaching healthy profitability typically takes three to six months.',
       },
       {
         q: 'Do you work with both Vendor Central (1P) and Seller Central (3P)?',
