@@ -113,6 +113,19 @@ export const OWNS: [title: string, body: string][] = [
   ['Strategy', 'Which products to push, fix or cut, decided from what each one earns after every fee.'],
 ]
 
+/** What happens on the Profit Audit page's offer: the audit is step 1, our team fixing it is step 2. */
+export const FIND_FIX: [title: string, body: string][] = [
+  [
+    'Find it',
+    'Your free audit shows profit by product, the ads that lose money, and every fix ranked by what it is worth.',
+  ],
+  [
+    'Fix it',
+    'Our operators do the work in your account. Campaigns go to breakeven, listings get rebuilt, inventory orders get placed.',
+  ],
+  ['Run it for profit', 'We own the channel month to month and report profit by product twice a week.'],
+]
+
 export const PHASES: [title: string, body: string][] = [
   ['Days 1 to 30: fix', 'Stop the losses. Campaigns to breakeven, listings rebuilt, inventory orders placed.'],
   ['Days 31 to 60: grow and train', 'Win the search terms you can win. Your team starts working from our SOPs.'],
@@ -285,37 +298,49 @@ export const THEMES: Record<ThemeKey, Theme> = {
   },
   audit: {
     path: '/lp/profit-audit',
-    eyebrow: 'The Profit Audit',
-    metaTitle: 'The Amazon Profit Audit',
-    metaDescription: `A free 10-section audit of your Amazon account: what each product really earns, and every fix ranked by what it is worth. Ready ${AUDIT_TIME} after you give us view-only access. Free for brands that qualify.`,
-    headline: 'This brand sold $835K on Amazon and kept 9%. Find out what you keep.',
-    sub: 'Fees, ads and returns took the rest, and 3 best sellers were losing money. The sales dashboard showed none of it.',
+    eyebrow: 'Your Fractional Amazon Operator',
+    metaTitle: 'Find and Fix Your Amazon Profit Leaks',
+    metaDescription: `Our operators find what is costing you profit on Amazon, then fix it in your account. Start with a 25-minute call and a free audit. ${TERMS.audit.meta}`,
+    headline: 'This brand sold $835K on Amazon and kept 9%. We find where your profit goes, then we fix it.',
+    sub: 'Amazon fees, product cost and ads took most of the rest, and 3 best sellers were losing money. Our senior operators and specialists find the same kind of leaks in your account, fix them, and run the channel for profit.',
     offer: [
-      'Get the same audit of your account, free.',
-      `You get 10 sections from your own data: what each product really earns, what is costing you profit, and every fix ranked by what it is worth. Ready ${AUDIT_TIME} after you give us view-only access.`,
+      'It starts with a 25-minute call and your free Profit Audit.',
+      'You see what each product really earns and what every fix is worth. Then you decide: run the plan with your own team, or have us run it.',
     ],
-    auditTitle: '10 sections. Every one ends in something you can act on.',
+    auditTitle: 'Step 1 is your free audit. It shows us both what to fix first.',
     bullets: [
-      'Profit by product, after every fee, ad and return',
-      'Fixes ranked by dollars per month',
-      'Yours to keep, whether or not we work together',
+      'Found: what each product really earns, after every fee, ad and return',
+      'Fixed: by our operators, inside your own account, in order of profit impact',
+      'Measured on contribution profit, reported twice a week',
+      TERMS.audit.bullet,
     ],
     proof: ['pet', 'cocktail', 'numnum'],
-    foundersTitle: 'The 2 people who build your audit',
+    foundersTitle: 'The 2 people who find the leaks and lead the fixes',
     faq: [
+      [
+        'What happens on the 25-minute call?',
+        'You tell Jon and Dan what is bugging you most about Amazon. We confirm you qualify, and you grant view-only access so your audit can start.',
+      ],
       Q.free,
       [
+        'What happens after the audit?',
+        'We take you through the findings and the 90-day plan on a 45-minute call. Then you decide who does it: your own team, or ours, month to month.',
+      ],
+      ['How soon will we see results?', 'Most brands see improvement within 60 to 90 days.'],
+      Q.agency,
+      Q.work,
+      [
         'Is it safe to give you access?',
-        "Access is view-only through Amazon's own user permissions. We cannot change anything, we never see bank or tax settings, and you can remove us in 1 click.",
+        "Access for the audit is view-only through Amazon's own user permissions. We cannot change anything, we never see bank or tax settings, and you can remove us in 1 click.",
       ],
       Q.link,
       [
         'How much of our time does it take?',
         'About 35 minutes before the audit: a 25-minute call and about 10 minutes to grant access. Then a 45-minute review call.',
       ],
-      Q.who,
-      ['What if we do not hire you?', 'You keep the audit and can remove our access the same day.'],
       TERMS.audit.faq,
+      Q.keep,
+      Q.who,
       Q.two,
     ],
   },

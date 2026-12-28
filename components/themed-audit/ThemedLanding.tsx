@@ -9,6 +9,7 @@ import {
   AFTER_90,
   AUDIT_GETS,
   CAPACITY,
+  FIND_FIX,
   HIRE_VS,
   LOGOS,
   OWNS,
@@ -299,10 +300,24 @@ function HireMath() {
   )
 }
 
-function ChannelOwner() {
+function FindAndFix() {
+  return (
+    <Section>
+      <div className="lbl">What we do about it</div>
+      <h2>We find the profit leaks. Then our team fixes them.</h2>
+      <p className="lead">Most brands see improvement within 60 to 90 days.</p>
+      <Cards cols={3} items={FIND_FIX} />
+      <div className="mid">
+        <AuditButton />
+      </div>
+    </Section>
+  )
+}
+
+function ChannelOwner({ label }: { label: string }) {
   return (
     <Section alt>
-      <div className="lbl">What your Head of Amazon owns</div>
+      <div className="lbl">{label}</div>
       <h2>If you want us to run the plan: 1 owner for the whole channel</h2>
       <Cards cols={4} items={OWNS} />
     </Section>
@@ -482,20 +497,18 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
 
         {theme === 'hoa' && <HireMath />}
         {theme === 'install' && <SkillsIncluded />}
-        <RealAudit alt={theme !== 'audit'} />
+        {theme === 'audit' && <FindAndFix />}
+        <RealAudit alt />
         <AuditSections title={t.auditTitle} cta={<AuditButton />} />
         <Steps />
         <Security />
 
-        {theme === 'hoa' && <ChannelOwner />}
+        {theme === 'hoa' && <ChannelOwner label="What your Head of Amazon owns" />}
+        {theme === 'audit' && <ChannelOwner label="What our team takes on" />}
         {theme === 'install' && <InstallBody />}
         <Proof keys={t.proof} />
-        {theme !== 'audit' && (
-          <>
-            <Versus theme={theme} />
-            <Commitment theme={theme} />
-          </>
-        )}
+        <Versus theme={theme} />
+        <Commitment theme={theme} />
         <Founders title={t.foundersTitle} />
         <Testimonials />
 
