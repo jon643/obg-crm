@@ -201,8 +201,15 @@ export const FIT_YES = [
   'You own or run a US consumer brand',
   `You sell ${MIN_REVENUE}+ a year across all channels: Amazon, retail, your own site`,
   'You have 10 to 100 SKUs and your own Seller Central account',
-  'You suspect Amazon should be earning you more than it does',
 ]
+
+/** The last line of the list: the reason they came, in the words of the page's own ad. */
+export const FIT_WHY: Record<ThemeKey, string> = {
+  hoa: 'You suspect Amazon should be earning you more than it does',
+  install: 'You suspect Amazon should be earning you more than it does',
+  audit: 'Every Amazon fee increase takes more of your margin',
+}
+
 export const FIT_NO = [
   'You resell other brands',
   'You have not launched yet',
@@ -362,10 +369,10 @@ export const THEMES: Record<ThemeKey, Theme> = {
   audit: {
     path: '/lp/profit-audit',
     eyebrow: 'Your Fractional Amazon Operator',
-    metaTitle: 'Find and Fix Your Amazon Profit Leaks',
-    metaDescription: `Our operators find what is costing you profit on Amazon, then fix it in your account. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.audit.meta}`,
-    headline: 'For every $100 you sell on Amazon, how much do you keep?',
-    sub: 'Amazon fees, ads, product cost, refunds and promos all come out first. We fill in the blanks from your own account, free. Then we show you what to fix first.',
+    metaTitle: 'Protect Your Amazon Margin as Fees Go Up',
+    metaDescription: `Amazon's fees keep going up. Your margin doesn't have to go down. Our operators find what you can win back, then fix it in your account. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.audit.meta}`,
+    headline: "Amazon's fees keep going up. Your margin doesn't have to go down.",
+    sub: "You've felt every increase. Our senior operators find the margin you can still win back, in your size tiers, pack sizes, stock and ads. It starts with a free audit of your own account.",
     auditTitle: 'Step 1 is your free audit. It shows us both what to fix first.',
     bullets: [
       'Found: what each product really earns, after every fee, ad and return',

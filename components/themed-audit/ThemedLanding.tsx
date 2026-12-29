@@ -3,7 +3,6 @@ import type { ReactNode } from 'react'
 import Link from 'next/link'
 import IClosedInline from '@/components/booking/IClosedInline'
 import MetaPixel from '@/components/landing/MetaPixel'
-import FillBlanks from './FillBlanks'
 import ScrollFx from './ScrollFx'
 import TrackBooking from './TrackBooking'
 import {
@@ -14,6 +13,7 @@ import {
   CTA_NOTE,
   FIND_FIX,
   FIT_NO,
+  FIT_WHY,
   FIT_YES,
   FOR_WHO,
   HIRE_VS,
@@ -302,21 +302,6 @@ function Testimonials() {
   )
 }
 
-/** Audit page: the blanks from the ad, ready to fill in. */
-function BlanksHook() {
-  return (
-    <section className="sec" id="blanks">
-      <div className="s-wrap" data-rv>
-        <div className="lbl">Fill in the blanks</div>
-        <h2>You know what you sell. Do you know what you keep?</h2>
-        <p className="lead">Try it with your own numbers. A rough guess is fine.</p>
-        <FillBlanks />
-        <Cta spot="blanks" />
-      </div>
-    </section>
-  )
-}
-
 /** Head of Amazon page: the job post from the ad, and who does each job at OBG. */
 function JobPostHook() {
   return (
@@ -376,14 +361,14 @@ function SkillHook() {
   )
 }
 
-function Fit() {
+function Fit({ theme }: { theme: ThemeKey }) {
   return (
     <Section alt>
       <div className="lbl">Is this for you?</div>
       <h2>Book if this sounds like you</h2>
       <div className="fit">
         <ul className="bul">
-          {FIT_YES.map(f => (
+          {[...FIT_YES, FIT_WHY[theme]].map(f => (
             <li key={f}>
               <Tick />
               <span>{f}</span>
@@ -638,7 +623,6 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
 
         {theme === 'hoa' && <JobPostHook />}
         {theme === 'install' && <SkillHook />}
-        {theme === 'audit' && <BlanksHook />}
         <Testimonials />
         <Proof keys={t.proof} />
         {theme === 'hoa' && <HireMath />}
@@ -654,7 +638,7 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
         <Versus theme={theme} />
         <Commitment theme={theme} />
         <Founders title={t.foundersTitle} />
-        <Fit />
+        <Fit theme={theme} />
 
         <section className="sec apply">
           <div className="s-wrap" style={{ textAlign: 'center' }} data-rv>
