@@ -5,11 +5,16 @@ import { trackEvent } from '@/lib/analytics'
 
 const BOOKING_ORIGIN = 'https://app.iclosed.io'
 
+function sendToMeta(...args: unknown[]) {
+  ;(window as unknown as { fbq?: (...args: unknown[]) => void }).fbq?.(...args)
+}
+
 /**
  * Measures the path to a booked call on the ad pages:
  *   audit_cta_click      a button that leads to the booking form, with where it sits
  *   audit_form_start     first click into the booking form (also sent to Meta as AuditFormStart)
  *   audit_form_message   what the booking form reports as the visitor moves through it
+ *   audit_call_booked    a call was booked (also sent to Meta as its standard Schedule event)
  * The form is another company's page in a frame, so what people type is never seen here.
  */
 export default function TrackBooking({ page }: { page: string }) {
@@ -27,7 +32,7 @@ export default function TrackBooking({ page }: { page: string }) {
         if (started || el?.tagName !== 'IFRAME' || !el.closest('#apply')) return
         started = true
         trackEvent('audit_form_start', { page })
-        ;(window as unknown as { fbq?: (...args: unknown[]) => void }).fbq?.('trackCustom', 'AuditFormStart', { page })
+        sendToMeta('trackCustom', 'AuditFormStart', { page })
       }, 0)
     }
 
@@ -38,6 +43,10 @@ export default function TrackBooking({ page }: { page: string }) {
       if (!type || type === 'iclosed.widget_height' || seen.has(type)) return
       seen.add(type)
       trackEvent('audit_form_message', { page, type })
+      if (type === 'iclosed.call_scheduled') {
+        trackEvent('audit_call_booked', { page })
+        sendToMeta('track', 'Schedule', { content_name: page })
+      }
     }
 
     document.addEventListener('click', onClick)
