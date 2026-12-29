@@ -17,12 +17,21 @@ export default function ScrollFx() {
     if (!root) return
     const cleanups: (() => void)[] = []
 
-    // Sticky audit button: visible whenever the booking card is out of view.
+    // Sticky audit button: visible whenever neither the booking card nor the first button is on screen.
     const stick = root.querySelector<HTMLElement>('.stick')
     const apply = root.querySelector<HTMLElement>('#apply')
     if (stick && apply) {
-      const io = new IntersectionObserver(([e]) => stick.classList.toggle('on', !e.isIntersecting))
+      const inView = new Set<Element>()
+      const io = new IntersectionObserver(entries => {
+        for (const e of entries) {
+          if (e.isIntersecting) inView.add(e.target)
+          else inView.delete(e.target)
+        }
+        stick.classList.toggle('on', inView.size === 0)
+      })
       io.observe(apply)
+      const heroButton = root.querySelector('.h-cta')
+      if (heroButton) io.observe(heroButton)
       cleanups.push(() => io.disconnect())
     }
 

@@ -3,19 +3,28 @@ import type { ReactNode } from 'react'
 import Link from 'next/link'
 import IClosedInline from '@/components/booking/IClosedInline'
 import MetaPixel from '@/components/landing/MetaPixel'
+import FillBlanks from './FillBlanks'
 import ScrollFx from './ScrollFx'
+import TrackBooking from './TrackBooking'
 import {
   ACCESS,
   AFTER_90,
   AUDIT_GETS,
   CAPACITY,
+  CTA_NOTE,
   FIND_FIX,
+  FIT_NO,
+  FIT_YES,
+  FOR_WHO,
   HIRE_VS,
+  JOB_POST,
   LOGOS,
   OWNS,
   PHASES,
   PROOF,
+  QUICK,
   SKILLS,
+  SKILL_STEPS,
   STATS,
   STEPS,
   TESTIMONIALS,
@@ -48,11 +57,21 @@ function Tick() {
   )
 }
 
-function AuditButton({ small = false }: { small?: boolean }) {
+function AuditButton({ small = false, spot = 'page' }: { small?: boolean; spot?: string }) {
   return (
-    <a className={small ? 'btn sm' : 'btn'} href="#apply">
+    <a className={small ? 'btn sm' : 'btn'} href="#apply" data-spot={spot}>
       Get My Free OBG360™ Audit
     </a>
+  )
+}
+
+/** Main button with the 3 things people want to know before they press it. */
+function Cta({ spot }: { spot: string }) {
+  return (
+    <div className="mid">
+      <AuditButton spot={spot} />
+      <p className="cta-n">{CTA_NOTE}</p>
+    </div>
   )
 }
 
@@ -283,6 +302,108 @@ function Testimonials() {
   )
 }
 
+/** Audit page: the blanks from the ad, ready to fill in. */
+function BlanksHook() {
+  return (
+    <section className="sec" id="blanks">
+      <div className="s-wrap" data-rv>
+        <div className="lbl">Fill in the blanks</div>
+        <h2>You know what you sell. Do you know what you keep?</h2>
+        <p className="lead">Try it with your own numbers. A rough guess is fine.</p>
+        <FillBlanks />
+        <Cta spot="blanks" />
+      </div>
+    </section>
+  )
+}
+
+/** Head of Amazon page: the job post from the ad, and who does each job at OBG. */
+function JobPostHook() {
+  return (
+    <section className="sec" id="four-jobs">
+      <div className="s-wrap" data-rv>
+        <div className="lbl">Before you post this job, read it again</div>
+        <h2>It says 1 role. It lists 4.</h2>
+        <p className="lead">1 person can be great at 1 of these. Your channel needs all 4 done well.</p>
+        <div className="jobs">
+          <div className="jobs-h">
+            <b>Head of Amazon</b>
+            <span>Who does it at OBG</span>
+          </div>
+          {JOB_POST.map(([duty, who, body], i) => (
+            <div className="job" key={duty}>
+              <i aria-hidden="true">{i + 1}</i>
+              <h3>{duty}</h3>
+              <div>
+                <b>{who}</b>
+                <p>{body}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+        <Cta spot="four-jobs" />
+      </div>
+    </section>
+  )
+}
+
+/** 90-Day Install page: the same AI with and without our instructions. */
+function SkillHook() {
+  return (
+    <section className="sec" id="skills">
+      <div className="s-wrap" data-rv>
+        <div className="lbl">Same AI, different instructions</div>
+        <h2>Your AI waits for a question. Ours already knows the job.</h2>
+        <div className="ai">
+          <div className="ai-a">
+            <div className="ai-k">Your AI today</div>
+            <p className="ai-b">How can I help?</p>
+            <p className="ai-s">So your team has to know what to ask, in what order, and whether the answer is right.</p>
+          </div>
+          <div className="ai-o">
+            <div className="ai-k">Our listing skill</div>
+            <ol>
+              {SKILL_STEPS.map(step => (
+                <li key={step}>{step}</li>
+              ))}
+            </ol>
+            <p className="ai-s">Installed in your team, with the training to use it. Yours to keep.</p>
+          </div>
+        </div>
+        <Cta spot="skills" />
+      </div>
+    </section>
+  )
+}
+
+function Fit() {
+  return (
+    <Section alt>
+      <div className="lbl">Is this for you?</div>
+      <h2>Book if this sounds like you</h2>
+      <div className="fit">
+        <ul className="bul">
+          {FIT_YES.map(f => (
+            <li key={f}>
+              <Tick />
+              <span>{f}</span>
+            </li>
+          ))}
+        </ul>
+        <div className="fit-no">
+          <b>Not a fit right now if</b>
+          <ul>
+            {FIT_NO.map(f => (
+              <li key={f}>{f}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <Cta spot="fit" />
+    </Section>
+  )
+}
+
 function HireMath() {
   return (
     <Section>
@@ -293,9 +414,7 @@ function HireMath() {
         department.
       </p>
       <Compare rows={HIRE_VS} wide />
-      <div className="mid">
-        <AuditButton />
-      </div>
+      <Cta spot="section" />
     </Section>
   )
 }
@@ -307,9 +426,7 @@ function FindAndFix() {
       <h2>We find the profit leaks. Then our team fixes them.</h2>
       <p className="lead">Most brands see improvement within 60 to 90 days.</p>
       <Cards cols={3} items={FIND_FIX} />
-      <div className="mid">
-        <AuditButton />
-      </div>
+      <Cta spot="section" />
     </Section>
   )
 }
@@ -334,9 +451,7 @@ function SkillsIncluded() {
         the same 5 areas we run for brands every week. Your people run them, review the results and make the decisions.
       </p>
       <Cards cols={3} items={SKILLS} />
-      <div className="mid">
-        <AuditButton />
-      </div>
+      <Cta spot="section" />
     </Section>
   )
 }
@@ -369,9 +484,7 @@ function InstallBody() {
         <div style={{ marginTop: -14 }}>
           <Cards cols={3} items={AFTER_90} />
         </div>
-        <div className="mid">
-          <AuditButton />
-        </div>
+        <Cta spot="section" />
       </Section>
     </>
   )
@@ -417,10 +530,13 @@ function Security() {
 /** Audit-first duplicate of 1 of the 3 themed ad landing pages. No site nav; every CTA scrolls to the booking card in the hero. */
 export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
   const t = THEMES[theme]
+  const [topBig, topWho, topBody] = PROOF[t.proof[0]]
 
   return (
     <div className="tl">
+      <link rel="preconnect" href="https://app.iclosed.io" />
       <MetaPixel />
+      <TrackBooking page={t.path} />
       <ScrollFx />
       <div className="prog" aria-hidden="true" />
 
@@ -429,7 +545,7 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
           <Link href="/" aria-label="Online Brand Growth home">
             <img src={`${IMG}obg-logo.png`} alt="Online Brand Growth" width={84} height={32} />
           </Link>
-          <AuditButton small />
+          <AuditButton small spot="header" />
         </div>
       </header>
 
@@ -437,21 +553,30 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
         <section className="hero">
           <div className="s-wrap hgrid">
             <div className="hl">
-              <span className="eyebrow">{t.eyebrow}</span>
+              <span className="eyebrow">{FOR_WHO}</span>
               <h1>{t.headline}</h1>
               <p className="sub">{t.sub}</p>
-              <p className="offer">
-                <b>{t.offer[0]}</b> {t.offer[1]}
-              </p>
+              <div className="h-cta">
+                <AuditButton spot="hero" />
+                <p className="cta-n">{CTA_NOTE}</p>
+              </div>
+              <div className="h-pf">
+                <b>{topBig}</b>
+                <p>
+                  <span>{topWho}.</span> {topBody}
+                </p>
+              </div>
             </div>
             <div className="hi">
               <div className="ic" id="apply">
                 <div className="ic-h">
                   <b>Get your free OBG360™ Amazon Channel Audit</b>
-                  <span>
-                    A $2,500 audit, free for brands that qualify. Pick a time for a 25-minute intro call and we take it
-                    from there.
-                  </span>
+                  <span>A $2,500 audit, free for brands that qualify.</span>
+                  <ol className="ic-s">
+                    <li>Answer a few questions</li>
+                    <li>Pick a time</li>
+                    <li>Talk to Jon or Dan for 25 minutes</li>
+                  </ol>
                 </div>
                 <div className="ic-w">
                   <IClosedInline title="Get your free OBG360™ Amazon Channel Audit" height={640} />
@@ -468,6 +593,14 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
                   </li>
                 ))}
               </ul>
+              <dl className="quick">
+                {QUICK.map(([q, a]) => (
+                  <div key={q}>
+                    <dt>{q}</dt>
+                    <dd>{a}</dd>
+                  </div>
+                ))}
+              </dl>
               <a className="see" href="#the-audit">
                 See what is inside a real audit
               </a>
@@ -503,22 +636,25 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
           </div>
         </div>
 
+        {theme === 'hoa' && <JobPostHook />}
+        {theme === 'install' && <SkillHook />}
+        {theme === 'audit' && <BlanksHook />}
+        <Testimonials />
+        <Proof keys={t.proof} />
         {theme === 'hoa' && <HireMath />}
         {theme === 'install' && <SkillsIncluded />}
-        {theme === 'audit' && <FindAndFix />}
         <RealAudit alt />
         <AuditSections title={t.auditTitle} cta={<AuditButton />} />
         <Steps />
         <Security />
 
-        {theme === 'hoa' && <ChannelOwner label="What your Head of Amazon owns" />}
+        {theme === 'audit' && <FindAndFix />}
         {theme === 'audit' && <ChannelOwner label="What our team takes on" />}
         {theme === 'install' && <InstallBody />}
-        <Proof keys={t.proof} />
         <Versus theme={theme} />
         <Commitment theme={theme} />
         <Founders title={t.foundersTitle} />
-        <Testimonials />
+        <Fit />
 
         <section className="sec apply">
           <div className="s-wrap" style={{ textAlign: 'center' }} data-rv>
@@ -534,7 +670,7 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
             <p className="lead" style={{ margin: '0 auto 24px', fontSize: 15 }}>
               {CAPACITY}
             </p>
-            <AuditButton />
+            <Cta spot="final" />
           </div>
         </section>
 
@@ -559,7 +695,7 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
 
       <div className="stick">
         <span>$2,500 audit, free if you qualify</span>
-        <AuditButton small />
+        <AuditButton small spot="sticky" />
       </div>
     </div>
   )

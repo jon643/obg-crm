@@ -175,6 +175,73 @@ export const AUDIT_GETS = [
   'Yours to keep for $0, whether or not we work together',
 ]
 
+/** Who the audit is for. Shown at the very top, so the right owners stay and the wrong ones do not book. */
+export const FOR_WHO = `For US consumer brands doing ${MIN_REVENUE}+ a year, across all channels`
+
+/** The small line under the main buttons. */
+export const CTA_NOTE = '25-minute call. No pitch. View-only access.'
+
+/** The doubts that stop people booking, answered beside the form. */
+export const QUICK: QA[] = [
+  [
+    'What happens on the call?',
+    'You tell us how you sell on Amazon today and what is costing you the most. We tell you if you qualify and how view-only access works. 25 minutes, no pitch.',
+  ],
+  [
+    "What's the catch?",
+    "There isn't one. The audit is how you judge our work before you decide anything. You keep it, whether or not we work together.",
+  ],
+  [
+    'Is my account safe?',
+    "Yes. We look, we cannot change anything. You add us on Amazon's own permissions screen, so you never share a password, and you can remove us in 1 click.",
+  ],
+]
+
+export const FIT_YES = [
+  'You own or run a US consumer brand',
+  `You sell ${MIN_REVENUE}+ a year across all channels: Amazon, retail, your own site`,
+  'You have 10 to 100 SKUs and your own Seller Central account',
+  'You suspect Amazon should be earning you more than it does',
+]
+export const FIT_NO = [
+  'You resell other brands',
+  'You have not launched yet',
+  `You are under ${MIN_REVENUE} a year across all channels`,
+]
+
+/** Head of Amazon: the job post from the ad, with who does each job at OBG. */
+export const JOB_POST: [duty: string, who: string, body: string][] = [
+  [
+    'Run the ads and make the creative',
+    'Our advertising and creative specialists',
+    'A breakeven ACOS for each product from your real margins, and the images and video that earn the click.',
+  ],
+  [
+    'Rebuild and manage the catalog',
+    'Our catalog specialists',
+    'Titles, images, keyword fields and A+ Content checked against the products that outrank you.',
+  ],
+  [
+    'Plan inventory and shipments',
+    'Our logistics specialist',
+    'Days of cover sized per product, so stock never costs you search placement.',
+  ],
+  [
+    'Set the strategy and own the profit',
+    'Jon Klein and Dan Balda, co-founders',
+    'Which products to push, fix or cut, decided from what each one earns after every fee.',
+  ],
+]
+
+/** 90-Day Install: one of our skills, step by step, as shown in the ad. */
+export const SKILL_STEPS = [
+  'Pull the keyword research',
+  "Check the title against Amazon's current rules",
+  'Compare the competitors that outrank you',
+  'Draft the listing',
+  'Flag it for review. A person makes the call',
+]
+
 export const CAPACITY = 'We only onboard 2 new brands per month, to ensure quality of service and team sanity.'
 
 const Q = {
@@ -215,8 +282,6 @@ export interface Theme {
   metaDescription: string
   headline: string
   sub: string
-  /** The audit promise, right under the subheadline. */
-  offer: [lead: string, rest: string]
   auditTitle: string
   bullets: string[]
   proof: ProofKey[]
@@ -230,12 +295,8 @@ export const THEMES: Record<ThemeKey, Theme> = {
     eyebrow: 'Fractional Head of Amazon',
     metaTitle: 'Your Fractional Head of Amazon',
     metaDescription: `2 senior Amazon operators and the specialists behind them, for less than 1 experienced hire. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.hoa.meta}`,
-    headline: 'Amazon is a 4-person job. Get the whole team for less than 1 experienced hire.',
-    sub: 'A junior Amazon manager costs about $80K a year. An experienced one costs $100K+, and still cannot cover ads and creative, catalog, logistics and strategy alone. OBG gives you 2 senior operators and the specialists behind them.',
-    offer: [
-      'It starts with a 25-minute call and your free OBG360™ Amazon Channel Audit.',
-      'See what that team finds in your account first: 10 sections from your own data, with every fix ranked by what it is worth. Specific enough to run without us.',
-    ],
+    headline: "Head of Amazon is 4 jobs. Don't hire 1 person for it. Get the whole team.",
+    sub: 'You get 2 senior operators plus specialists in ads and creative, catalog and logistics, for less than 1 experienced hire. See what they would fix first in your account, free.',
     auditTitle: 'See the work before you hire anyone',
     bullets: [
       '2 senior operators who set your Amazon strategy',
@@ -264,12 +325,8 @@ export const THEMES: Record<ThemeKey, Theme> = {
     eyebrow: 'The 90-Day Install',
     metaTitle: 'The 90-Day Install',
     metaDescription: `We fix your Amazon channel, train your team and install the AI systems we run it with, in 90 days. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.install.meta}`,
-    headline: 'We fix your Amazon channel, train your team, and install the AI systems we run it with. In 90 days.',
-    sub: `Our operators do the fixes inside your account. Then we train your team on our SOPs and hand over the Claude skills we use every week. It is a 90-day engagement, and everything we build stays with you.`,
-    offer: [
-      'It starts with a 25-minute call and your free OBG360™ Amazon Channel Audit.',
-      'You get 10 sections from your own data and the 90-day plan itself, with every fix ranked by what it is worth. Yours to keep, whatever you decide.',
-    ],
+    headline: "You have AI. You don't have our instructions for it.",
+    sub: 'In 90 days we fix your Amazon channel, train your team and install the Claude skills we run it with. Your free audit comes first and shows what to fix.',
     auditTitle: 'Your 90-day plan comes out of this audit',
     bullets: [
       'Fixed: the profit leaks your audit finds, by our operators',
@@ -307,12 +364,8 @@ export const THEMES: Record<ThemeKey, Theme> = {
     eyebrow: 'Your Fractional Amazon Operator',
     metaTitle: 'Find and Fix Your Amazon Profit Leaks',
     metaDescription: `Our operators find what is costing you profit on Amazon, then fix it in your account. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.audit.meta}`,
-    headline: 'This brand sold $835K on Amazon and kept 9%. We find where your profit goes, then we fix it.',
-    sub: 'Amazon fees, product cost and ads took most of the rest, and 3 best sellers were losing money. Our senior operators and specialists find the same kind of leaks in your account, fix them, and run the channel for profit.',
-    offer: [
-      'It starts with a 25-minute call and your free OBG360™ Amazon Channel Audit.',
-      'You see what each product really earns and what every fix is worth. Then you decide: run the plan with your own team, or have us run it.',
-    ],
+    headline: 'For every $100 you sell on Amazon, how much do you keep?',
+    sub: 'Amazon fees, ads, product cost, refunds and promos all come out first. We fill in the blanks from your own account, free. Then we show you what to fix first.',
     auditTitle: 'Step 1 is your free audit. It shows us both what to fix first.',
     bullets: [
       'Found: what each product really earns, after every fee, ad and return',
