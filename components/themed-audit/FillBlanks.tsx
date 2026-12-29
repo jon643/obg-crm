@@ -48,7 +48,8 @@ export default function FillBlanks() {
 
   let line = "Don't know one? Leave it blank. Finding it is our job."
   if (keep !== null && sales !== null) {
-    const month = whole((Math.abs(keep) / 100) * sales)
+    const costs = (v.fees ?? 0) + (v.ads ?? 0) + (v.cost ?? 0) + (v.other ?? 0)
+    const month = whole(Math.abs(sales - costs))
     line =
       keep >= 0
         ? `That is about $${month} a month. Your free audit shows which products earn it, and which ones lose money.`
@@ -104,7 +105,7 @@ export default function FillBlanks() {
             <span>Product cost, refunds, promos</span>
             <b>{show(goods)}</b>
           </div>
-          <div className={keep !== null && keep < 0 ? 'keep neg' : 'keep'}>
+          <div className={keep === null || keep < 0 ? 'keep neg' : 'keep'}>
             <span>You keep</span>
             <b>{show(keep)}</b>
             <small>Before overhead</small>

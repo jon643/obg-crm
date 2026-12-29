@@ -575,7 +575,7 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
                   <ol className="ic-s">
                     <li>Answer a few questions</li>
                     <li>Pick a time</li>
-                    <li>Talk to Jon or Dan for 25 minutes</li>
+                    <li>Talk to a co-founder for 25 minutes</li>
                   </ol>
                 </div>
                 <div className="ic-w">
