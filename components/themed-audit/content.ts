@@ -40,7 +40,7 @@ export const STEPS: [title: string, body: string, tag?: string][] = [
   ['Pick a time', 'Answer a few questions about your brand and choose a slot.'],
   [
     '25-minute intro call',
-    'You tell Jon and Dan what is bugging you most about Amazon. We confirm you qualify and you grant view-only access.',
+    'You tell Jon or Dan what is bugging you most about Amazon. We confirm you qualify and you grant view-only access.',
   ],
   [
     `Your OBG360™ Amazon Channel Audit in ${AUDIT_TIME}`,
@@ -171,7 +171,7 @@ export const AUDIT_GETS = [
   'Your Amazon profit, product by product',
   'The searches you can win, and the ads that lose money',
   'Every fix ranked by dollars per month',
-  'A 90-day plan, walked through with Jon and Dan',
+  'A 90-day plan, walked through with Jon or Dan',
   'Yours to keep for $0, whether or not we work together',
 ]
 
@@ -385,7 +385,7 @@ export const THEMES: Record<ThemeKey, Theme> = {
     faq: [
       [
         'What happens on the 25-minute call?',
-        'You tell Jon and Dan what is bugging you most about Amazon. We confirm you qualify, and you grant view-only access so your audit can start.',
+        'You tell Jon or Dan what is bugging you most about Amazon. We confirm you qualify, and you grant view-only access so your audit can start.',
       ],
       Q.free,
       [

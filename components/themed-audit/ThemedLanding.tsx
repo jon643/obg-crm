@@ -224,7 +224,7 @@ function Steps() {
       <h2>From a 25-minute call to your finished audit</h2>
       <p className="lead">
         It takes about 35 minutes of your time: the call, plus 10 minutes to add us with view-only access. Then we do
-        the work. Both calls are with Jon and Dan.
+        the work. Both calls are with Jon or Dan.
       </p>
       <div className="steps">
         {STEPS.map(([title, body, tag]) => (
