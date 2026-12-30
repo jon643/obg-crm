@@ -12,6 +12,8 @@ const IMG = '/themed/'
  * has no video. Put the file (or a hosted mp4 link) and a still picture here to show it.
  */
 const VIDEO: { src: string; poster: string } | null = null
+/** On previews only, a marked space shows where the video will sit. It never shows on the live site. */
+const SHOW_SPACE = !VIDEO && process.env.VERCEL_ENV === 'preview'
 
 /** One line that carries the promise of the ad page they booked from onto this page. */
 const OFFER: Record<string, string> = {
@@ -89,7 +91,7 @@ export default function Booked({ from = '' }: { from?: string }) {
 
       <main>
         <section className="hero">
-          <div className={VIDEO ? 's-wrap split' : 's-wrap'}>
+          <div className={VIDEO || SHOW_SPACE ? 's-wrap split' : 's-wrap'}>
             <div>
               <span className="eyebrow">You are booked</span>
               <h1>Your call is booked. Here is how to get the most out of it.</h1>
@@ -101,6 +103,7 @@ export default function Booked({ from = '' }: { from?: string }) {
               </p>
             </div>
             {VIDEO && <video controls playsInline preload="none" src={VIDEO.src} poster={VIDEO.poster} />}
+            {SHOW_SPACE && <div className="vid-space">Your video goes here (shown on this preview only)</div>}
           </div>
         </section>
 
