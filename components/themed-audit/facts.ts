@@ -48,7 +48,7 @@ const MONTH_TO_MONTH: Terms = {
 
 const NINETY_DAYS: Terms = {
   meta: 'A 90-day engagement.',
-  bullet: 'A 90-day engagement. Everything we build stays with you.',
+  bullet: 'A 90-day engagement, then month to month if you want us to stay.',
   versusRow: 'A 90-day commitment, then month to month if you want us to stay',
   sectionLabel: 'The commitment',
   sectionTitle: '90 days, so the whole plan gets installed',

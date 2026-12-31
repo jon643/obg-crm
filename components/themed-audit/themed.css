@@ -233,6 +233,18 @@
 .tl .ai li { counter-increment:ai;display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:center;font-weight:600;font-size:16px;line-height:1.35; }
 .tl .ai li:before { content:counter(ai);width:28px;height:28px;border-radius:50%;background:#ff795e;color:#fff;font:700 14px var(--font-sora),sans-serif;display:grid;place-items:center; }
 
+/* Audit page: the 10 sections at a glance. */
+.tl .ten-w { padding:40px 0 0; }
+.tl .ten { background:#1f2540;border:1px solid #2c334e;border-radius:16px;padding:22px 20px; }
+.tl .ten h2 { font-size:22px;line-height:1.25;margin-bottom:14px; }
+.tl .ten ol { list-style:none;margin:0;padding:0;counter-reset:ten;display:grid;gap:10px; }
+.tl .ten li { counter-increment:ten;display:flex;align-items:center;gap:10px;color:#dfe4f3;font-size:15px;line-height:1.35; }
+.tl .ten li:before { content:counter(ten);flex:none;width:26px;height:26px;border-radius:50%;background:#ff795e;color:#fff;font:700 13px var(--font-sora),sans-serif;display:grid;place-items:center; }
+@media (min-width: 760px) {
+  .tl .ten { padding:28px 32px; }
+  .tl .ten ol { grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column;gap:12px 40px; }
+}
+
 /* Is this for you. */
 .tl .fit { display:grid;gap:16px;margin-top:22px; }
 .tl .fit .bul li { font-size:16px; }
