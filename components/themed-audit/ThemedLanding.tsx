@@ -27,6 +27,7 @@ import {
   SKILL_STEPS,
   STATS,
   STEPS,
+  TEN,
   TESTIMONIALS,
   THEMES,
   VERSUS,
@@ -182,6 +183,24 @@ function Proof({ keys }: { keys: ProofKey[] }) {
   )
 }
 
+/** Audit page: all 10 sections at a glance, for people who clicked an ad for the free audit. */
+function TenSections() {
+  return (
+    <section className="ten-w">
+      <div className="s-wrap" data-rv>
+        <div className="ten">
+          <h2>10 sections, on your own account</h2>
+          <ol>
+            {TEN.map(x => (
+              <li key={x}>{x}</li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function Versus({ theme }: { theme: ThemeKey }) {
   const rows = VERSUS.slice(1)
   return (
@@ -199,10 +218,10 @@ function Versus({ theme }: { theme: ThemeKey }) {
   )
 }
 
-function Commitment({ theme }: { theme: ThemeKey }) {
+function Commitment({ theme, alt = true }: { theme: ThemeKey; alt?: boolean }) {
   const t = TERMS[theme]
   return (
-    <section className="sec alt">
+    <section className={alt ? 'sec alt' : 'sec'}>
       <div className="s-wrap split" data-rv>
         <div>
           <div className="lbl">{t.sectionLabel}</div>
@@ -555,8 +574,8 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
             <div className="hi">
               <div className="ic" id="apply">
                 <div className="ic-h">
-                  <b>Get your free OBG360™ Amazon Channel Audit</b>
-                  <span>A $2,500 audit, free for brands that qualify.</span>
+                  <b>{t.boxTitle}</b>
+                  <span>{t.boxLine}</span>
                   <ol className="ic-s">
                     <li>Answer a few questions</li>
                     <li>Pick a time</li>
@@ -621,6 +640,8 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
           </div>
         </div>
 
+        {theme === 'audit' && <TenSections />}
+        {theme === 'audit' && <Versus theme={theme} />}
         {theme === 'hoa' && <JobPostHook />}
         {theme === 'install' && <SkillHook />}
         <Testimonials />
@@ -635,8 +656,8 @@ export default function ThemedLanding({ theme }: { theme: ThemeKey }) {
         {theme === 'audit' && <FindAndFix />}
         {theme === 'audit' && <ChannelOwner label="What our team takes on" />}
         {theme === 'install' && <InstallBody />}
-        <Versus theme={theme} />
-        <Commitment theme={theme} />
+        {theme !== 'audit' && <Versus theme={theme} />}
+        <Commitment theme={theme} alt={theme !== 'audit'} />
         <Founders title={t.foundersTitle} />
         <Fit theme={theme} />
 

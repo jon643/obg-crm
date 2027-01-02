@@ -175,6 +175,20 @@ export const AUDIT_GETS = [
   'Yours to keep for $0, whether or not we work together',
 ]
 
+/** The 10 sections in a few words each, for the short list near the top of the audit page. Same order as AuditSections. */
+export const TEN = [
+  'Where you can win page 1',
+  'What shoppers search for',
+  'Whether they can find you',
+  'Whether your pages sell',
+  'Which ads earn and which lose',
+  'Which discounts pay off',
+  'Whether stock protects your rank',
+  'What each product really earns',
+  'What puts your account at risk',
+  'What to fix first, and its worth',
+]
+
 /** Who the audit is for. Shown at the very top, so the right owners stay and the wrong ones do not book. */
 export const FOR_WHO = `For US consumer brands doing ${MIN_REVENUE}+ a year, across all channels`
 
@@ -289,6 +303,10 @@ export interface Theme {
   metaDescription: string
   headline: string
   sub: string
+  /** Title of the booking box. It carries the page's own offer, so the box matches the ad that was clicked. */
+  boxTitle: string
+  /** The line under it. Always names the audit. */
+  boxLine: string
   auditTitle: string
   bullets: string[]
   proof: ProofKey[]
@@ -303,7 +321,9 @@ export const THEMES: Record<ThemeKey, Theme> = {
     metaTitle: 'Your Fractional Head of Amazon',
     metaDescription: `2 senior Amazon operators and the specialists behind them, for less than 1 experienced hire. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.hoa.meta}`,
     headline: "Head of Amazon is 4 jobs. Don't hire 1 person for it. Get the whole team.",
-    sub: 'You get 2 senior operators plus specialists in ads and creative, catalog and logistics, for less than 1 experienced hire. See what they would fix first in your account, free.',
+    sub: 'Your fractional Amazon team: 2 senior operators plus specialists in ads and creative, catalog and logistics, for less than 1 experienced hire. See what they would fix first in your account, free.',
+    boxTitle: 'See what your team would fix first, free',
+    boxLine: 'It starts with your OBG360™ Amazon Channel Audit. $2,500, free for brands that qualify.',
     auditTitle: 'See the work before you hire anyone',
     bullets: [
       '2 senior operators who set your Amazon strategy',
@@ -333,7 +353,9 @@ export const THEMES: Record<ThemeKey, Theme> = {
     metaTitle: 'The 90-Day Install',
     metaDescription: `We fix your Amazon channel, train your team and install the AI systems we run it with, in 90 days. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.install.meta}`,
     headline: "You have AI. You don't have our instructions for it.",
-    sub: 'In 90 days we fix your Amazon channel, train your team and install the Claude skills we run it with. Your free audit comes first and shows what to fix.',
+    sub: 'In 90 days we fix your Amazon channel, train your team and install the Claude skills we run it with. Everything we build stays with you. Your free audit comes first and shows what to fix.',
+    boxTitle: 'Your 90 days start with this free audit',
+    boxLine: 'The OBG360™ Amazon Channel Audit. $2,500, free for brands that qualify.',
     auditTitle: 'Your 90-day plan comes out of this audit',
     bullets: [
       'Fixed: the profit leaks your audit finds, by our operators',
@@ -373,6 +395,8 @@ export const THEMES: Record<ThemeKey, Theme> = {
     metaDescription: `Amazon's fees keep going up. Your margin doesn't have to go down. Our operators find what you can win back, then fix it in your account. Start with a 25-minute call and a free OBG360™ Amazon Channel Audit. ${TERMS.audit.meta}`,
     headline: "Amazon's fees keep going up. Your margin doesn't have to go down.",
     sub: "You've felt every increase. Our senior operators find the margin you can still win back, in your size tiers, pack sizes, stock and ads. It starts with a free audit of your own account.",
+    boxTitle: 'Get your free OBG360™ Amazon Channel Audit',
+    boxLine: 'A $2,500 audit, free for brands that qualify.',
     auditTitle: 'Step 1 is your free audit. It shows us both what to fix first.',
     bullets: [
       'Found: what each product really earns, after every fee, ad and return',
