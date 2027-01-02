@@ -4,6 +4,8 @@ import { useEffect } from 'react'
 import { trackEvent } from '@/lib/analytics'
 
 const BOOKING_ORIGIN = 'https://app.iclosed.io'
+/** Long enough for Google and Meta to receive the booking before the page changes. */
+const THANK_YOU_DELAY = 1500
 
 function sendToMeta(...args: unknown[]) {
   ;(window as unknown as { fbq?: (...args: unknown[]) => void }).fbq?.(...args)
@@ -16,6 +18,10 @@ function sendToMeta(...args: unknown[]) {
  *   audit_form_message   what the booking form reports as the visitor moves through it
  *   audit_call_booked    a call was booked (also sent to Meta as its standard Schedule event)
  * The form is another company's page in a frame, so what people type is never seen here.
+ *
+ * After a booking the visitor moves on to our own thank-you page (/lp/booked). It is told only
+ * which ad page they came from, never who they are. The booking is counted here and not there,
+ * so reloading the thank-you page cannot count it twice.
  */
 export default function TrackBooking({ page }: { page: string }) {
   useEffect(() => {
@@ -46,6 +52,8 @@ export default function TrackBooking({ page }: { page: string }) {
       if (type === 'iclosed.call_scheduled') {
         trackEvent('audit_call_booked', { page })
         sendToMeta('track', 'Schedule', { content_name: page })
+        const from = page.split('/').pop() ?? ''
+        window.setTimeout(() => window.location.assign(`/lp/booked?from=${encodeURIComponent(from)}`), THANK_YOU_DELAY)
       }
     }
 

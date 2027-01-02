@@ -251,3 +251,17 @@
   .tl .ai>div { padding:28px; }
   .tl .fit { grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:start; }
 }
+
+/* Thank-you page after booking (/lp/booked) */
+.tl.bk .hero h1 { max-width:20ch; }
+.tl.bk .hero .sub { max-width:60ch; }
+.tl.bk .hero video { width:100%;border-radius:16px;margin-top:24px;background:#0b0e1f; }
+.tl.bk .vid-space { display:grid;place-items:center;aspect-ratio:16/9;margin-top:24px;padding:16px;text-align:center;border:2px dashed #3d4666;border-radius:16px;color:#9aa3c0;font-size:14px; }
+.tl.bk .bring { margin-top:40px; }
+.tl.bk .bring .bul { margin:24px 0 18px; }
+.tl.bk .bring .lead { font-size:15px; }
+@media (min-width: 760px) {
+  .tl.bk .steps { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .tl.bk .split { align-items:start; }
+  .tl.bk .bring, .tl.bk .hero video, .tl.bk .vid-space { margin-top:0; }
+}
